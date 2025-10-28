@@ -1,0 +1,2524 @@
+# Grace project file
+#
+@version 50125
+@page size 1322, 1075
+@page scroll 5%
+@page inout 5%
+@link page off
+@map font 8 to "Courier", "Courier"
+@map font 10 to "Courier-Bold", "Courier-Bold"
+@map font 11 to "Courier-BoldOblique", "Courier-BoldOblique"
+@map font 9 to "Courier-Oblique", "Courier-Oblique"
+@map font 14 to "Courier-Regular", "Courier-Regular"
+@map font 15 to "D050000L-Regular", "D050000L-Regular"
+@map font 4 to "Helvetica", "Helvetica"
+@map font 6 to "Helvetica-Bold", "Helvetica-Bold"
+@map font 7 to "Helvetica-BoldOblique", "Helvetica-BoldOblique"
+@map font 5 to "Helvetica-Oblique", "Helvetica-Oblique"
+@map font 20 to "NimbusMonoPS-Bold", "NimbusMonoPS-Bold"
+@map font 21 to "NimbusMonoPS-BoldItalic", "NimbusMonoPS-BoldItalic"
+@map font 22 to "NimbusMonoPS-Italic", "NimbusMonoPS-Italic"
+@map font 23 to "NimbusMonoPS-Regular", "NimbusMonoPS-Regular"
+@map font 24 to "NimbusRoman-Bold", "NimbusRoman-Bold"
+@map font 25 to "NimbusRoman-BoldItalic", "NimbusRoman-BoldItalic"
+@map font 26 to "NimbusRoman-Italic", "NimbusRoman-Italic"
+@map font 27 to "NimbusRoman-Regular", "NimbusRoman-Regular"
+@map font 28 to "NimbusSans-Bold", "NimbusSans-Bold"
+@map font 29 to "NimbusSans-BoldItalic", "NimbusSans-BoldItalic"
+@map font 30 to "NimbusSans-Italic", "NimbusSans-Italic"
+@map font 31 to "NimbusSans-Regular", "NimbusSans-Regular"
+@map font 32 to "NimbusSansNarrow-Bold", "NimbusSansNarrow-Bold"
+@map font 33 to "NimbusSansNarrow-BoldOblique", "NimbusSansNarrow-BoldOblique"
+@map font 34 to "NimbusSansNarrow-Oblique", "NimbusSansNarrow-Oblique"
+@map font 35 to "NimbusSansNarrow-Regular", "NimbusSansNarrow-Regular"
+@map font 36 to "P052-Bold", "P052-Bold"
+@map font 37 to "P052-BoldItalic", "P052-BoldItalic"
+@map font 38 to "P052-Italic", "P052-Italic"
+@map font 39 to "P052-Roman", "P052-Roman"
+@map font 40 to "StandardSymbolsPS-Regular", "StandardSymbolsPS-Regular"
+@map font 12 to "Symbol", "Symbol"
+@map font 2 to "Times-Bold", "Times-Bold"
+@map font 3 to "Times-BoldItalic", "Times-BoldItalic"
+@map font 1 to "Times-Italic", "Times-Italic"
+@map font 0 to "Times-Roman", "Times-Roman"
+@map font 46 to "URWBookman-Demi", "URWBookman-Demi"
+@map font 47 to "URWBookman-DemiItalic", "URWBookman-DemiItalic"
+@map font 48 to "URWBookman-Light", "URWBookman-Light"
+@map font 49 to "URWBookman-LightItalic", "URWBookman-LightItalic"
+@map font 50 to "URWGothic-Book", "URWGothic-Book"
+@map font 51 to "URWGothic-BookOblique", "URWGothic-BookOblique"
+@map font 52 to "URWGothic-Demi", "URWGothic-Demi"
+@map font 53 to "URWGothic-DemiOblique", "URWGothic-DemiOblique"
+@map font 54 to "Utopia-Bold", "Utopia-Bold"
+@map font 55 to "Utopia-BoldItalic", "Utopia-BoldItalic"
+@map font 56 to "Utopia-Italic", "Utopia-Italic"
+@map font 57 to "Utopia-Regular", "Utopia-Regular"
+@map font 58 to "Z003-MediumItalic", "Z003-MediumItalic"
+@map font 13 to "ZapfDingbats", "ZapfDingbats"
+@map color 0 to (255, 255, 255), "white"
+@map color 1 to (0, 0, 0), "black"
+@map color 2 to (255, 0, 0), "red"
+@map color 3 to (0, 255, 0), "green"
+@map color 4 to (0, 0, 255), "blue"
+@map color 5 to (255, 255, 0), "yellow"
+@map color 6 to (188, 143, 143), "brown"
+@map color 7 to (220, 220, 220), "grey"
+@map color 8 to (148, 0, 211), "violet"
+@map color 9 to (0, 255, 255), "cyan"
+@map color 10 to (255, 0, 255), "magenta"
+@map color 11 to (255, 165, 0), "orange"
+@map color 12 to (114, 33, 188), "indigo"
+@map color 13 to (103, 7, 72), "maroon"
+@map color 14 to (64, 224, 208), "turquoise"
+@map color 15 to (0, 139, 0), "green4"
+@reference date 0
+@date wrap off
+@date wrap year 1950
+@default linewidth 1.0
+@default linestyle 1
+@default color 1
+@default pattern 1
+@default font 0
+@default char size 1.000000
+@default symbol size 1.000000
+@default sformat "%.8g"
+@background color 0
+@page background fill on
+@timestamp off
+@timestamp 0.03, 0.03
+@timestamp color 1
+@timestamp rot 0
+@timestamp font 0
+@timestamp char size 1.000000
+@timestamp def "Sun Mar 17 19:30:15 2024"
+@with string
+@    string on
+@    string loctype view
+@    string 0.572226099093, 0.900209351012
+@    string color 1
+@    string rot 0
+@    string font 0
+@    string just 0
+@    string char size 1.250000
+@    string def "(a) ferromagnetic regime"
+@with string
+@    string on
+@    string loctype view
+@    string 0.559665038381, 0.591765526867
+@    string color 1
+@    string rot 0
+@    string font 0
+@    string just 0
+@    string char size 1.250000
+@    string def "(b) antiferromagnetic regime"
+@with string
+@    string on
+@    string loctype view
+@    string 0.617585484996, 0.301465457083
+@    string color 1
+@    string rot 0
+@    string font 0
+@    string just 0
+@    string char size 1.250000
+@    string def "(c)  uncorrelated state"
+@r0 off
+@link r0 to g0
+@r0 type above
+@r0 linestyle 1
+@r0 linewidth 1.0
+@r0 color 1
+@r0 line 0, 0, 0, 0
+@r1 off
+@link r1 to g0
+@r1 type above
+@r1 linestyle 1
+@r1 linewidth 1.0
+@r1 color 1
+@r1 line 0, 0, 0, 0
+@r2 off
+@link r2 to g0
+@r2 type above
+@r2 linestyle 1
+@r2 linewidth 1.0
+@r2 color 1
+@r2 line 0, 0, 0, 0
+@r3 off
+@link r3 to g0
+@r3 type above
+@r3 linestyle 1
+@r3 linewidth 1.0
+@r3 color 1
+@r3 line 0, 0, 0, 0
+@r4 off
+@link r4 to g0
+@r4 type above
+@r4 linestyle 1
+@r4 linewidth 1.0
+@r4 color 1
+@r4 line 0, 0, 0, 0
+@g0 on
+@g0 hidden false
+@g0 type XY
+@g0 stacked false
+@g0 bar hgap 0.000000
+@g0 fixedpoint off
+@g0 fixedpoint type 0
+@g0 fixedpoint xy 0.000000, 0.000000
+@g0 fixedpoint format general general
+@g0 fixedpoint prec 6, 6
+@with g0
+@    world 0, -30, 160, 30
+@    stack world 0, 0, 0, 0
+@    znorm 1
+@    view 0.105373, 0.660851, 1.202373, 0.973482
+@    title ""
+@    title font 0
+@    title size 1.500000
+@    title color 1
+@    subtitle ""
+@    subtitle font 0
+@    subtitle size 1.000000
+@    subtitle color 1
+@    xaxes scale Normal
+@    yaxes scale Normal
+@    xaxes invert off
+@    yaxes invert off
+@    xaxis  on
+@    xaxis  type zero false
+@    xaxis  offset 0.000000 , 0.000000
+@    xaxis  bar on
+@    xaxis  bar color 1
+@    xaxis  bar linestyle 1
+@    xaxis  bar linewidth 1.0
+@    xaxis  label ""
+@    xaxis  label layout para
+@    xaxis  label place auto
+@    xaxis  label char size 1.800000
+@    xaxis  label font 0
+@    xaxis  label color 1
+@    xaxis  label place normal
+@    xaxis  tick on
+@    xaxis  tick major 20
+@    xaxis  tick minor ticks 1
+@    xaxis  tick default 6
+@    xaxis  tick place rounded true
+@    xaxis  tick in
+@    xaxis  tick major size 1.000000
+@    xaxis  tick major color 1
+@    xaxis  tick major linewidth 1.0
+@    xaxis  tick major linestyle 1
+@    xaxis  tick major grid off
+@    xaxis  tick minor color 1
+@    xaxis  tick minor linewidth 1.0
+@    xaxis  tick minor linestyle 1
+@    xaxis  tick minor grid off
+@    xaxis  tick minor size 0.500000
+@    xaxis  ticklabel on
+@    xaxis  ticklabel format general
+@    xaxis  ticklabel prec 5
+@    xaxis  ticklabel formula ""
+@    xaxis  ticklabel append ""
+@    xaxis  ticklabel prepend ""
+@    xaxis  ticklabel angle 0
+@    xaxis  ticklabel skip 0
+@    xaxis  ticklabel stagger 0
+@    xaxis  ticklabel place normal
+@    xaxis  ticklabel offset auto
+@    xaxis  ticklabel offset 0.000000 , 0.010000
+@    xaxis  ticklabel start type auto
+@    xaxis  ticklabel start 0.000000
+@    xaxis  ticklabel stop type auto
+@    xaxis  ticklabel stop 0.000000
+@    xaxis  ticklabel char size 0.000000
+@    xaxis  ticklabel font 0
+@    xaxis  ticklabel color 1
+@    xaxis  tick place both
+@    xaxis  tick spec type none
+@    yaxis  on
+@    yaxis  type zero false
+@    yaxis  offset 0.000000 , 0.000000
+@    yaxis  bar on
+@    yaxis  bar color 1
+@    yaxis  bar linestyle 1
+@    yaxis  bar linewidth 1.0
+@    yaxis  label "J\sy"
+@    yaxis  label layout para
+@    yaxis  label place auto
+@    yaxis  label char size 1.000000
+@    yaxis  label font 0
+@    yaxis  label color 1
+@    yaxis  label place normal
+@    yaxis  tick on
+@    yaxis  tick major 10
+@    yaxis  tick minor ticks 1
+@    yaxis  tick default 6
+@    yaxis  tick place rounded true
+@    yaxis  tick in
+@    yaxis  tick major size 1.000000
+@    yaxis  tick major color 1
+@    yaxis  tick major linewidth 1.0
+@    yaxis  tick major linestyle 1
+@    yaxis  tick major grid off
+@    yaxis  tick minor color 1
+@    yaxis  tick minor linewidth 1.0
+@    yaxis  tick minor linestyle 1
+@    yaxis  tick minor grid off
+@    yaxis  tick minor size 0.500000
+@    yaxis  ticklabel on
+@    yaxis  ticklabel format general
+@    yaxis  ticklabel prec 5
+@    yaxis  ticklabel formula ""
+@    yaxis  ticklabel append ""
+@    yaxis  ticklabel prepend ""
+@    yaxis  ticklabel angle 0
+@    yaxis  ticklabel skip 0
+@    yaxis  ticklabel stagger 0
+@    yaxis  ticklabel place normal
+@    yaxis  ticklabel offset auto
+@    yaxis  ticklabel offset 0.000000 , 0.010000
+@    yaxis  ticklabel start type auto
+@    yaxis  ticklabel start 0.000000
+@    yaxis  ticklabel stop type auto
+@    yaxis  ticklabel stop 0.000000
+@    yaxis  ticklabel char size 1.000000
+@    yaxis  ticklabel font 0
+@    yaxis  ticklabel color 1
+@    yaxis  tick place both
+@    yaxis  tick spec type none
+@    altxaxis  off
+@    altyaxis  off
+@    legend on
+@    legend loctype view
+@    legend 0.95, 0.95
+@    legend box color 1
+@    legend box pattern 1
+@    legend box linewidth 2.0
+@    legend box linestyle 1
+@    legend box fill color 0
+@    legend box fill pattern 1
+@    legend font 0
+@    legend char size 0.650000
+@    legend color 1
+@    legend length 4
+@    legend vgap 1
+@    legend hgap 1
+@    legend invert false
+@    frame type 0
+@    frame linestyle 1
+@    frame linewidth 2.0
+@    frame color 1
+@    frame pattern 1
+@    frame background color 0
+@    frame background pattern 0
+@    s0 hidden false
+@    s0 type xy
+@    s0 symbol 4
+@    s0 symbol size 0.500000
+@    s0 symbol color 1
+@    s0 symbol pattern 1
+@    s0 symbol fill color 1
+@    s0 symbol fill pattern 0
+@    s0 symbol linewidth 1.0
+@    s0 symbol linestyle 1
+@    s0 symbol char 65
+@    s0 symbol char font 0
+@    s0 symbol skip 0
+@    s0 line type 1
+@    s0 line linestyle 1
+@    s0 line linewidth 2.0
+@    s0 line color 1
+@    s0 line pattern 1
+@    s0 baseline type 0
+@    s0 baseline off
+@    s0 dropline off
+@    s0 fill type 0
+@    s0 fill rule 0
+@    s0 fill color 1
+@    s0 fill pattern 1
+@    s0 avalue off
+@    s0 avalue type 2
+@    s0 avalue char size 1.000000
+@    s0 avalue font 0
+@    s0 avalue color 1
+@    s0 avalue rot 0
+@    s0 avalue format general
+@    s0 avalue prec 3
+@    s0 avalue prepend ""
+@    s0 avalue append ""
+@    s0 avalue offset 0.000000 , 0.000000
+@    s0 errorbar on
+@    s0 errorbar place both
+@    s0 errorbar color 1
+@    s0 errorbar pattern 1
+@    s0 errorbar size 1.000000
+@    s0 errorbar linewidth 1.0
+@    s0 errorbar linestyle 1
+@    s0 errorbar riser linewidth 1.0
+@    s0 errorbar riser linestyle 1
+@    s0 errorbar riser clip off
+@    s0 errorbar riser clip length 0.100000
+@    s0 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f02/d1/Out_FySuper.dat"
+@    s0 legend  "\xf=0.2, d=2, \f{} D=15"
+@    s1 hidden false
+@    s1 type xy
+@    s1 symbol 4
+@    s1 symbol size 0.500000
+@    s1 symbol color 2
+@    s1 symbol pattern 1
+@    s1 symbol fill color 2
+@    s1 symbol fill pattern 0
+@    s1 symbol linewidth 1.0
+@    s1 symbol linestyle 1
+@    s1 symbol char 65
+@    s1 symbol char font 0
+@    s1 symbol skip 0
+@    s1 line type 1
+@    s1 line linestyle 1
+@    s1 line linewidth 2.0
+@    s1 line color 2
+@    s1 line pattern 1
+@    s1 baseline type 0
+@    s1 baseline off
+@    s1 dropline off
+@    s1 fill type 0
+@    s1 fill rule 0
+@    s1 fill color 1
+@    s1 fill pattern 1
+@    s1 avalue off
+@    s1 avalue type 2
+@    s1 avalue char size 1.000000
+@    s1 avalue font 0
+@    s1 avalue color 1
+@    s1 avalue rot 0
+@    s1 avalue format general
+@    s1 avalue prec 3
+@    s1 avalue prepend ""
+@    s1 avalue append ""
+@    s1 avalue offset 0.000000 , 0.000000
+@    s1 errorbar on
+@    s1 errorbar place both
+@    s1 errorbar color 2
+@    s1 errorbar pattern 1
+@    s1 errorbar size 1.000000
+@    s1 errorbar linewidth 1.0
+@    s1 errorbar linestyle 1
+@    s1 errorbar riser linewidth 1.0
+@    s1 errorbar riser linestyle 1
+@    s1 errorbar riser clip off
+@    s1 errorbar riser clip length 0.100000
+@    s1 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f02/d2/Out_FySuper.dat"
+@    s1 legend  "\xf=0.2, d=2, \f{} D=20"
+@    s2 hidden false
+@    s2 type xy
+@    s2 symbol 4
+@    s2 symbol size 0.500000
+@    s2 symbol color 3
+@    s2 symbol pattern 1
+@    s2 symbol fill color 3
+@    s2 symbol fill pattern 0
+@    s2 symbol linewidth 1.0
+@    s2 symbol linestyle 1
+@    s2 symbol char 65
+@    s2 symbol char font 0
+@    s2 symbol skip 0
+@    s2 line type 1
+@    s2 line linestyle 1
+@    s2 line linewidth 2.0
+@    s2 line color 3
+@    s2 line pattern 1
+@    s2 baseline type 0
+@    s2 baseline off
+@    s2 dropline off
+@    s2 fill type 0
+@    s2 fill rule 0
+@    s2 fill color 1
+@    s2 fill pattern 1
+@    s2 avalue off
+@    s2 avalue type 2
+@    s2 avalue char size 1.000000
+@    s2 avalue font 0
+@    s2 avalue color 1
+@    s2 avalue rot 0
+@    s2 avalue format general
+@    s2 avalue prec 3
+@    s2 avalue prepend ""
+@    s2 avalue append ""
+@    s2 avalue offset 0.000000 , 0.000000
+@    s2 errorbar on
+@    s2 errorbar place both
+@    s2 errorbar color 3
+@    s2 errorbar pattern 1
+@    s2 errorbar size 1.000000
+@    s2 errorbar linewidth 1.0
+@    s2 errorbar linestyle 1
+@    s2 errorbar riser linewidth 1.0
+@    s2 errorbar riser linestyle 1
+@    s2 errorbar riser clip off
+@    s2 errorbar riser clip length 0.100000
+@    s2 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f02/d3/Out_FySuper.dat"
+@    s2 legend  "\xf=0.2, d=2, \f{} D=25"
+@    s3 hidden false
+@    s3 type xy
+@    s3 symbol 4
+@    s3 symbol size 0.500000
+@    s3 symbol color 4
+@    s3 symbol pattern 1
+@    s3 symbol fill color 4
+@    s3 symbol fill pattern 0
+@    s3 symbol linewidth 1.0
+@    s3 symbol linestyle 1
+@    s3 symbol char 65
+@    s3 symbol char font 0
+@    s3 symbol skip 0
+@    s3 line type 1
+@    s3 line linestyle 1
+@    s3 line linewidth 2.0
+@    s3 line color 4
+@    s3 line pattern 1
+@    s3 baseline type 0
+@    s3 baseline off
+@    s3 dropline off
+@    s3 fill type 0
+@    s3 fill rule 0
+@    s3 fill color 1
+@    s3 fill pattern 1
+@    s3 avalue off
+@    s3 avalue type 2
+@    s3 avalue char size 1.000000
+@    s3 avalue font 0
+@    s3 avalue color 1
+@    s3 avalue rot 0
+@    s3 avalue format general
+@    s3 avalue prec 3
+@    s3 avalue prepend ""
+@    s3 avalue append ""
+@    s3 avalue offset 0.000000 , 0.000000
+@    s3 errorbar on
+@    s3 errorbar place both
+@    s3 errorbar color 4
+@    s3 errorbar pattern 1
+@    s3 errorbar size 1.000000
+@    s3 errorbar linewidth 1.0
+@    s3 errorbar linestyle 1
+@    s3 errorbar riser linewidth 1.0
+@    s3 errorbar riser linestyle 1
+@    s3 errorbar riser clip off
+@    s3 errorbar riser clip length 0.100000
+@    s3 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f025/d1/Out_FySuper.dat"
+@    s3 legend  "\xf=0.25, d=2, \f{} D=15"
+@    s4 hidden false
+@    s4 type xy
+@    s4 symbol 4
+@    s4 symbol size 0.500000
+@    s4 symbol color 5
+@    s4 symbol pattern 1
+@    s4 symbol fill color 5
+@    s4 symbol fill pattern 0
+@    s4 symbol linewidth 1.0
+@    s4 symbol linestyle 1
+@    s4 symbol char 65
+@    s4 symbol char font 0
+@    s4 symbol skip 0
+@    s4 line type 1
+@    s4 line linestyle 1
+@    s4 line linewidth 2.0
+@    s4 line color 5
+@    s4 line pattern 1
+@    s4 baseline type 0
+@    s4 baseline off
+@    s4 dropline off
+@    s4 fill type 0
+@    s4 fill rule 0
+@    s4 fill color 1
+@    s4 fill pattern 1
+@    s4 avalue off
+@    s4 avalue type 2
+@    s4 avalue char size 1.000000
+@    s4 avalue font 0
+@    s4 avalue color 1
+@    s4 avalue rot 0
+@    s4 avalue format general
+@    s4 avalue prec 3
+@    s4 avalue prepend ""
+@    s4 avalue append ""
+@    s4 avalue offset 0.000000 , 0.000000
+@    s4 errorbar on
+@    s4 errorbar place both
+@    s4 errorbar color 5
+@    s4 errorbar pattern 1
+@    s4 errorbar size 1.000000
+@    s4 errorbar linewidth 1.0
+@    s4 errorbar linestyle 1
+@    s4 errorbar riser linewidth 1.0
+@    s4 errorbar riser linestyle 1
+@    s4 errorbar riser clip off
+@    s4 errorbar riser clip length 0.100000
+@    s4 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f025/d2/Out_FySuper.dat"
+@    s4 legend  "\xf=0.25, d=2, \f{} D=20"
+@    s5 hidden false
+@    s5 type xy
+@    s5 symbol 4
+@    s5 symbol size 0.500000
+@    s5 symbol color 11
+@    s5 symbol pattern 1
+@    s5 symbol fill color 11
+@    s5 symbol fill pattern 0
+@    s5 symbol linewidth 1.0
+@    s5 symbol linestyle 1
+@    s5 symbol char 65
+@    s5 symbol char font 0
+@    s5 symbol skip 0
+@    s5 line type 1
+@    s5 line linestyle 1
+@    s5 line linewidth 2.0
+@    s5 line color 11
+@    s5 line pattern 1
+@    s5 baseline type 0
+@    s5 baseline off
+@    s5 dropline off
+@    s5 fill type 0
+@    s5 fill rule 0
+@    s5 fill color 1
+@    s5 fill pattern 1
+@    s5 avalue off
+@    s5 avalue type 2
+@    s5 avalue char size 1.000000
+@    s5 avalue font 0
+@    s5 avalue color 1
+@    s5 avalue rot 0
+@    s5 avalue format general
+@    s5 avalue prec 3
+@    s5 avalue prepend ""
+@    s5 avalue append ""
+@    s5 avalue offset 0.000000 , 0.000000
+@    s5 errorbar on
+@    s5 errorbar place both
+@    s5 errorbar color 11
+@    s5 errorbar pattern 1
+@    s5 errorbar size 1.000000
+@    s5 errorbar linewidth 1.0
+@    s5 errorbar linestyle 1
+@    s5 errorbar riser linewidth 1.0
+@    s5 errorbar riser linestyle 1
+@    s5 errorbar riser clip off
+@    s5 errorbar riser clip length 0.100000
+@    s5 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f025/d3/Out_FySuper.dat"
+@    s5 legend  "\xf=0.25, d=2, \f{} D=25"
+@    s6 hidden false
+@    s6 type xy
+@    s6 symbol 4
+@    s6 symbol size 0.500000
+@    s6 symbol color 10
+@    s6 symbol pattern 1
+@    s6 symbol fill color 10
+@    s6 symbol fill pattern 0
+@    s6 symbol linewidth 1.0
+@    s6 symbol linestyle 1
+@    s6 symbol char 65
+@    s6 symbol char font 0
+@    s6 symbol skip 0
+@    s6 line type 1
+@    s6 line linestyle 1
+@    s6 line linewidth 2.0
+@    s6 line color 10
+@    s6 line pattern 1
+@    s6 baseline type 0
+@    s6 baseline off
+@    s6 dropline off
+@    s6 fill type 0
+@    s6 fill rule 0
+@    s6 fill color 1
+@    s6 fill pattern 1
+@    s6 avalue off
+@    s6 avalue type 2
+@    s6 avalue char size 1.000000
+@    s6 avalue font 0
+@    s6 avalue color 1
+@    s6 avalue rot 0
+@    s6 avalue format general
+@    s6 avalue prec 3
+@    s6 avalue prepend ""
+@    s6 avalue append ""
+@    s6 avalue offset 0.000000 , 0.000000
+@    s6 errorbar on
+@    s6 errorbar place both
+@    s6 errorbar color 10
+@    s6 errorbar pattern 1
+@    s6 errorbar size 1.000000
+@    s6 errorbar linewidth 1.0
+@    s6 errorbar linestyle 1
+@    s6 errorbar riser linewidth 1.0
+@    s6 errorbar riser linestyle 1
+@    s6 errorbar riser clip off
+@    s6 errorbar riser clip length 0.100000
+@    s6 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a2f025/d4/Out_FySuper.dat"
+@    s6 legend  "\xf=0.25, d=2, \f{} D=30"
+@    s7 hidden false
+@    s7 type xy
+@    s7 symbol 4
+@    s7 symbol size 0.500000
+@    s7 symbol color 8
+@    s7 symbol pattern 1
+@    s7 symbol fill color 8
+@    s7 symbol fill pattern 0
+@    s7 symbol linewidth 1.0
+@    s7 symbol linestyle 1
+@    s7 symbol char 65
+@    s7 symbol char font 0
+@    s7 symbol skip 0
+@    s7 line type 1
+@    s7 line linestyle 1
+@    s7 line linewidth 2.0
+@    s7 line color 8
+@    s7 line pattern 1
+@    s7 baseline type 0
+@    s7 baseline off
+@    s7 dropline off
+@    s7 fill type 0
+@    s7 fill rule 0
+@    s7 fill color 1
+@    s7 fill pattern 1
+@    s7 avalue off
+@    s7 avalue type 2
+@    s7 avalue char size 1.000000
+@    s7 avalue font 0
+@    s7 avalue color 1
+@    s7 avalue rot 0
+@    s7 avalue format general
+@    s7 avalue prec 3
+@    s7 avalue prepend ""
+@    s7 avalue append ""
+@    s7 avalue offset 0.000000 , 0.000000
+@    s7 errorbar on
+@    s7 errorbar place both
+@    s7 errorbar color 8
+@    s7 errorbar pattern 1
+@    s7 errorbar size 1.000000
+@    s7 errorbar linewidth 1.0
+@    s7 errorbar linestyle 1
+@    s7 errorbar riser linewidth 1.0
+@    s7 errorbar riser linestyle 1
+@    s7 errorbar riser clip off
+@    s7 errorbar riser clip length 0.100000
+@    s7 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a4f03/d2/Out_FySuper.dat"
+@    s7 legend  "\xf=0.3, d=4, \f{} D=20"
+@g1 on
+@g1 hidden false
+@g1 type XY
+@g1 stacked false
+@g1 bar hgap 0.000000
+@g1 fixedpoint off
+@g1 fixedpoint type 0
+@g1 fixedpoint xy 0.000000, 0.000000
+@g1 fixedpoint format general general
+@g1 fixedpoint prec 6, 6
+@with g1
+@    world 0, -30, 160, 40
+@    stack world 0, 0, 0, 0
+@    znorm 1
+@    view 0.109560, 0.373343, 1.202373, 0.634334
+@    title ""
+@    title font 0
+@    title size 1.500000
+@    title color 1
+@    subtitle ""
+@    subtitle font 0
+@    subtitle size 1.000000
+@    subtitle color 1
+@    xaxes scale Normal
+@    yaxes scale Normal
+@    xaxes invert off
+@    yaxes invert off
+@    xaxis  on
+@    xaxis  type zero false
+@    xaxis  offset 0.000000 , 0.000000
+@    xaxis  bar on
+@    xaxis  bar color 1
+@    xaxis  bar linestyle 1
+@    xaxis  bar linewidth 1.0
+@    xaxis  label ""
+@    xaxis  label layout para
+@    xaxis  label place auto
+@    xaxis  label char size 1.000000
+@    xaxis  label font 0
+@    xaxis  label color 1
+@    xaxis  label place normal
+@    xaxis  tick on
+@    xaxis  tick major 20
+@    xaxis  tick minor ticks 1
+@    xaxis  tick default 6
+@    xaxis  tick place rounded true
+@    xaxis  tick in
+@    xaxis  tick major size 1.000000
+@    xaxis  tick major color 1
+@    xaxis  tick major linewidth 1.0
+@    xaxis  tick major linestyle 1
+@    xaxis  tick major grid off
+@    xaxis  tick minor color 1
+@    xaxis  tick minor linewidth 1.0
+@    xaxis  tick minor linestyle 1
+@    xaxis  tick minor grid off
+@    xaxis  tick minor size 0.500000
+@    xaxis  ticklabel on
+@    xaxis  ticklabel format general
+@    xaxis  ticklabel prec 5
+@    xaxis  ticklabel formula ""
+@    xaxis  ticklabel append ""
+@    xaxis  ticklabel prepend ""
+@    xaxis  ticklabel angle 0
+@    xaxis  ticklabel skip 0
+@    xaxis  ticklabel stagger 0
+@    xaxis  ticklabel place normal
+@    xaxis  ticklabel offset auto
+@    xaxis  ticklabel offset 0.000000 , 0.010000
+@    xaxis  ticklabel start type auto
+@    xaxis  ticklabel start 0.000000
+@    xaxis  ticklabel stop type auto
+@    xaxis  ticklabel stop 0.000000
+@    xaxis  ticklabel char size 0.000000
+@    xaxis  ticklabel font 0
+@    xaxis  ticklabel color 1
+@    xaxis  tick place both
+@    xaxis  tick spec type none
+@    yaxis  on
+@    yaxis  type zero false
+@    yaxis  offset 0.000000 , 0.000000
+@    yaxis  bar on
+@    yaxis  bar color 1
+@    yaxis  bar linestyle 1
+@    yaxis  bar linewidth 1.0
+@    yaxis  label "J\sy"
+@    yaxis  label layout para
+@    yaxis  label place auto
+@    yaxis  label char size 1.000000
+@    yaxis  label font 0
+@    yaxis  label color 1
+@    yaxis  label place normal
+@    yaxis  tick on
+@    yaxis  tick major 10
+@    yaxis  tick minor ticks 1
+@    yaxis  tick default 6
+@    yaxis  tick place rounded true
+@    yaxis  tick in
+@    yaxis  tick major size 1.000000
+@    yaxis  tick major color 1
+@    yaxis  tick major linewidth 1.0
+@    yaxis  tick major linestyle 1
+@    yaxis  tick major grid off
+@    yaxis  tick minor color 1
+@    yaxis  tick minor linewidth 1.0
+@    yaxis  tick minor linestyle 1
+@    yaxis  tick minor grid off
+@    yaxis  tick minor size 0.500000
+@    yaxis  ticklabel on
+@    yaxis  ticklabel format general
+@    yaxis  ticklabel prec 5
+@    yaxis  ticklabel formula ""
+@    yaxis  ticklabel append ""
+@    yaxis  ticklabel prepend ""
+@    yaxis  ticklabel angle 0
+@    yaxis  ticklabel skip 0
+@    yaxis  ticklabel stagger 0
+@    yaxis  ticklabel place normal
+@    yaxis  ticklabel offset auto
+@    yaxis  ticklabel offset 0.000000 , 0.010000
+@    yaxis  ticklabel start type auto
+@    yaxis  ticklabel start 0.000000
+@    yaxis  ticklabel stop type auto
+@    yaxis  ticklabel stop 0.000000
+@    yaxis  ticklabel char size 1.000000
+@    yaxis  ticklabel font 0
+@    yaxis  ticklabel color 1
+@    yaxis  tick place both
+@    yaxis  tick spec type none
+@    altxaxis  off
+@    altyaxis  off
+@    legend on
+@    legend loctype view
+@    legend 0.95, 0.55
+@    legend box color 1
+@    legend box pattern 1
+@    legend box linewidth 2.0
+@    legend box linestyle 1
+@    legend box fill color 0
+@    legend box fill pattern 1
+@    legend font 0
+@    legend char size 0.650000
+@    legend color 1
+@    legend length 4
+@    legend vgap 1
+@    legend hgap 1
+@    legend invert false
+@    frame type 0
+@    frame linestyle 1
+@    frame linewidth 2.0
+@    frame color 1
+@    frame pattern 1
+@    frame background color 0
+@    frame background pattern 0
+@    s0 hidden false
+@    s0 type xy
+@    s0 symbol 6
+@    s0 symbol size 0.500000
+@    s0 symbol color 1
+@    s0 symbol pattern 1
+@    s0 symbol fill color 1
+@    s0 symbol fill pattern 0
+@    s0 symbol linewidth 1.0
+@    s0 symbol linestyle 1
+@    s0 symbol char 65
+@    s0 symbol char font 0
+@    s0 symbol skip 0
+@    s0 line type 1
+@    s0 line linestyle 1
+@    s0 line linewidth 2.0
+@    s0 line color 1
+@    s0 line pattern 1
+@    s0 baseline type 0
+@    s0 baseline off
+@    s0 dropline off
+@    s0 fill type 0
+@    s0 fill rule 0
+@    s0 fill color 1
+@    s0 fill pattern 1
+@    s0 avalue off
+@    s0 avalue type 2
+@    s0 avalue char size 1.000000
+@    s0 avalue font 0
+@    s0 avalue color 1
+@    s0 avalue rot 0
+@    s0 avalue format general
+@    s0 avalue prec 3
+@    s0 avalue prepend ""
+@    s0 avalue append ""
+@    s0 avalue offset 0.000000 , 0.000000
+@    s0 errorbar on
+@    s0 errorbar place both
+@    s0 errorbar color 1
+@    s0 errorbar pattern 1
+@    s0 errorbar size 1.000000
+@    s0 errorbar linewidth 1.0
+@    s0 errorbar linestyle 1
+@    s0 errorbar riser linewidth 1.0
+@    s0 errorbar riser linestyle 1
+@    s0 errorbar riser clip off
+@    s0 errorbar riser clip length 0.100000
+@    s0 comment "/home/felipe/Documents/@ApoloN_Synch/N_Sych_a10f02/d5/Out_FySuper.dat"
+@    s0 legend  "\xf=0.2, d=10, \f{} D=35"
+@    s1 hidden false
+@    s1 type xy
+@    s1 symbol 6
+@    s1 symbol size 0.500000
+@    s1 symbol color 2
+@    s1 symbol pattern 1
+@    s1 symbol fill color 2
+@    s1 symbol fill pattern 0
+@    s1 symbol linewidth 1.0
+@    s1 symbol linestyle 1
+@    s1 symbol char 65
+@    s1 symbol char font 0
+@    s1 symbol skip 0
+@    s1 line type 1
+@    s1 line linestyle 1
+@    s1 line linewidth 2.0
+@    s1 line color 2
+@    s1 line pattern 1
+@    s1 baseline type 0
+@    s1 baseline off
+@    s1 dropline off
+@    s1 fill type 0
+@    s1 fill rule 0
+@    s1 fill color 1
+@    s1 fill pattern 1
+@    s1 avalue off
+@    s1 avalue type 2
+@    s1 avalue char size 1.000000
+@    s1 avalue font 0
+@    s1 avalue color 1
+@    s1 avalue rot 0
+@    s1 avalue format general
+@    s1 avalue prec 3
+@    s1 avalue prepend ""
+@    s1 avalue append ""
+@    s1 avalue offset 0.000000 , 0.000000
+@    s1 errorbar on
+@    s1 errorbar place both
+@    s1 errorbar color 2
+@    s1 errorbar pattern 1
+@    s1 errorbar size 1.000000
+@    s1 errorbar linewidth 1.0
+@    s1 errorbar linestyle 1
+@    s1 errorbar riser linewidth 1.0
+@    s1 errorbar riser linestyle 1
+@    s1 errorbar riser clip off
+@    s1 errorbar riser clip length 0.100000
+@    s1 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a10f025/d5/Out_FySuper.dat"
+@    s1 legend  "\xf=0.25, d=10, \f{} D=35"
+@    s2 hidden false
+@    s2 type xy
+@    s2 symbol 6
+@    s2 symbol size 0.500000
+@    s2 symbol color 3
+@    s2 symbol pattern 1
+@    s2 symbol fill color 3
+@    s2 symbol fill pattern 0
+@    s2 symbol linewidth 1.0
+@    s2 symbol linestyle 1
+@    s2 symbol char 65
+@    s2 symbol char font 0
+@    s2 symbol skip 0
+@    s2 line type 1
+@    s2 line linestyle 1
+@    s2 line linewidth 2.0
+@    s2 line color 3
+@    s2 line pattern 1
+@    s2 baseline type 0
+@    s2 baseline off
+@    s2 dropline off
+@    s2 fill type 0
+@    s2 fill rule 0
+@    s2 fill color 1
+@    s2 fill pattern 1
+@    s2 avalue off
+@    s2 avalue type 2
+@    s2 avalue char size 1.000000
+@    s2 avalue font 0
+@    s2 avalue color 1
+@    s2 avalue rot 0
+@    s2 avalue format general
+@    s2 avalue prec 3
+@    s2 avalue prepend ""
+@    s2 avalue append ""
+@    s2 avalue offset 0.000000 , 0.000000
+@    s2 errorbar on
+@    s2 errorbar place both
+@    s2 errorbar color 3
+@    s2 errorbar pattern 1
+@    s2 errorbar size 1.000000
+@    s2 errorbar linewidth 1.0
+@    s2 errorbar linestyle 1
+@    s2 errorbar riser linewidth 1.0
+@    s2 errorbar riser linestyle 1
+@    s2 errorbar riser clip off
+@    s2 errorbar riser clip length 0.100000
+@    s2 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a10f025/d6/Out_FySuper.dat"
+@    s2 legend  "\xf=0.25, d=10, \f{} D=40"
+@    s3 hidden false
+@    s3 type xy
+@    s3 symbol 6
+@    s3 symbol size 0.500000
+@    s3 symbol color 4
+@    s3 symbol pattern 1
+@    s3 symbol fill color 4
+@    s3 symbol fill pattern 0
+@    s3 symbol linewidth 1.0
+@    s3 symbol linestyle 1
+@    s3 symbol char 65
+@    s3 symbol char font 0
+@    s3 symbol skip 0
+@    s3 line type 1
+@    s3 line linestyle 1
+@    s3 line linewidth 2.0
+@    s3 line color 4
+@    s3 line pattern 1
+@    s3 baseline type 0
+@    s3 baseline off
+@    s3 dropline off
+@    s3 fill type 0
+@    s3 fill rule 0
+@    s3 fill color 1
+@    s3 fill pattern 1
+@    s3 avalue off
+@    s3 avalue type 2
+@    s3 avalue char size 1.000000
+@    s3 avalue font 0
+@    s3 avalue color 1
+@    s3 avalue rot 0
+@    s3 avalue format general
+@    s3 avalue prec 3
+@    s3 avalue prepend ""
+@    s3 avalue append ""
+@    s3 avalue offset 0.000000 , 0.000000
+@    s3 errorbar on
+@    s3 errorbar place both
+@    s3 errorbar color 4
+@    s3 errorbar pattern 1
+@    s3 errorbar size 1.000000
+@    s3 errorbar linewidth 1.0
+@    s3 errorbar linestyle 1
+@    s3 errorbar riser linewidth 1.0
+@    s3 errorbar riser linestyle 1
+@    s3 errorbar riser clip off
+@    s3 errorbar riser clip length 0.100000
+@    s3 comment "/home/felipe/Documents/@ApoloN_Synch/N_Synch_a10f03/d6/Out_FySuper.dat"
+@    s3 legend  "\xf=0.3, d=10, \f{} D=40"
+@    s4 hidden false
+@    s4 type xy
+@    s4 symbol 6
+@    s4 symbol size 0.500000
+@    s4 symbol color 8
+@    s4 symbol pattern 1
+@    s4 symbol fill color 8
+@    s4 symbol fill pattern 0
+@    s4 symbol linewidth 1.0
+@    s4 symbol linestyle 1
+@    s4 symbol char 65
+@    s4 symbol char font 0
+@    s4 symbol skip 0
+@    s4 line type 1
+@    s4 line linestyle 1
+@    s4 line linewidth 2.0
+@    s4 line color 8
+@    s4 line pattern 1
+@    s4 baseline type 0
+@    s4 baseline off
+@    s4 dropline off
+@    s4 fill type 0
+@    s4 fill rule 0
+@    s4 fill color 1
+@    s4 fill pattern 1
+@    s4 avalue off
+@    s4 avalue type 2
+@    s4 avalue char size 1.000000
+@    s4 avalue font 0
+@    s4 avalue color 1
+@    s4 avalue rot 0
+@    s4 avalue format general
+@    s4 avalue prec 3
+@    s4 avalue prepend ""
+@    s4 avalue append ""
+@    s4 avalue offset 0.000000 , 0.000000
+@    s4 errorbar on
+@    s4 errorbar place both
+@    s4 errorbar color 8
+@    s4 errorbar pattern 1
+@    s4 errorbar size 1.000000
+@    s4 errorbar linewidth 1.0
+@    s4 errorbar linestyle 1
+@    s4 errorbar riser linewidth 1.0
+@    s4 errorbar riser linestyle 1
+@    s4 errorbar riser clip off
+@    s4 errorbar riser clip length 0.100000
+@    s4 comment "/home/felipe/Documents/@ApoloN_Synch/N_SynchroD40f03/d6/Out_FySuper.dat"
+@    s4 legend  "\xf=0.3, d=12, \f{} D=40"
+@g2 on
+@g2 hidden false
+@g2 type XY
+@g2 stacked false
+@g2 bar hgap 0.000000
+@g2 fixedpoint off
+@g2 fixedpoint type 0
+@g2 fixedpoint xy 0.000000, 0.000000
+@g2 fixedpoint format general general
+@g2 fixedpoint prec 6, 6
+@with g2
+@    world 0, -30, 160, 30
+@    stack world 0, 0, 0, 0
+@    znorm 1
+@    view 0.110956, 0.067690, 1.200279, 0.342638
+@    title ""
+@    title font 0
+@    title size 1.500000
+@    title color 1
+@    subtitle ""
+@    subtitle font 0
+@    subtitle size 1.000000
+@    subtitle color 1
+@    xaxes scale Normal
+@    yaxes scale Normal
+@    xaxes invert off
+@    yaxes invert off
+@    xaxis  on
+@    xaxis  type zero false
+@    xaxis  offset 0.000000 , 0.000000
+@    xaxis  bar on
+@    xaxis  bar color 1
+@    xaxis  bar linestyle 1
+@    xaxis  bar linewidth 1.0
+@    xaxis  label "x"
+@    xaxis  label layout para
+@    xaxis  label place auto
+@    xaxis  label char size 1.250000
+@    xaxis  label font 0
+@    xaxis  label color 1
+@    xaxis  label place normal
+@    xaxis  tick on
+@    xaxis  tick major 20
+@    xaxis  tick minor ticks 1
+@    xaxis  tick default 6
+@    xaxis  tick place rounded true
+@    xaxis  tick in
+@    xaxis  tick major size 1.000000
+@    xaxis  tick major color 1
+@    xaxis  tick major linewidth 1.0
+@    xaxis  tick major linestyle 1
+@    xaxis  tick major grid off
+@    xaxis  tick minor color 1
+@    xaxis  tick minor linewidth 1.0
+@    xaxis  tick minor linestyle 1
+@    xaxis  tick minor grid off
+@    xaxis  tick minor size 0.500000
+@    xaxis  ticklabel on
+@    xaxis  ticklabel format general
+@    xaxis  ticklabel prec 5
+@    xaxis  ticklabel formula ""
+@    xaxis  ticklabel append ""
+@    xaxis  ticklabel prepend ""
+@    xaxis  ticklabel angle 0
+@    xaxis  ticklabel skip 0
+@    xaxis  ticklabel stagger 0
+@    xaxis  ticklabel place normal
+@    xaxis  ticklabel offset auto
+@    xaxis  ticklabel offset 0.000000 , 0.010000
+@    xaxis  ticklabel start type auto
+@    xaxis  ticklabel start 0.000000
+@    xaxis  ticklabel stop type auto
+@    xaxis  ticklabel stop 0.000000
+@    xaxis  ticklabel char size 1.250000
+@    xaxis  ticklabel font 0
+@    xaxis  ticklabel color 1
+@    xaxis  tick place both
+@    xaxis  tick spec type none
+@    yaxis  on
+@    yaxis  type zero false
+@    yaxis  offset 0.000000 , 0.000000
+@    yaxis  bar on
+@    yaxis  bar color 1
+@    yaxis  bar linestyle 1
+@    yaxis  bar linewidth 1.0
+@    yaxis  label "J\sy"
+@    yaxis  label layout para
+@    yaxis  label place auto
+@    yaxis  label char size 1.000000
+@    yaxis  label font 0
+@    yaxis  label color 1
+@    yaxis  label place normal
+@    yaxis  tick on
+@    yaxis  tick major 10
+@    yaxis  tick minor ticks 1
+@    yaxis  tick default 6
+@    yaxis  tick place rounded true
+@    yaxis  tick in
+@    yaxis  tick major size 1.000000
+@    yaxis  tick major color 1
+@    yaxis  tick major linewidth 1.0
+@    yaxis  tick major linestyle 1
+@    yaxis  tick major grid off
+@    yaxis  tick minor color 1
+@    yaxis  tick minor linewidth 1.0
+@    yaxis  tick minor linestyle 1
+@    yaxis  tick minor grid off
+@    yaxis  tick minor size 0.500000
+@    yaxis  ticklabel on
+@    yaxis  ticklabel format general
+@    yaxis  ticklabel prec 5
+@    yaxis  ticklabel formula ""
+@    yaxis  ticklabel append ""
+@    yaxis  ticklabel prepend ""
+@    yaxis  ticklabel angle 0
+@    yaxis  ticklabel skip 0
+@    yaxis  ticklabel stagger 0
+@    yaxis  ticklabel place normal
+@    yaxis  ticklabel offset auto
+@    yaxis  ticklabel offset 0.000000 , 0.010000
+@    yaxis  ticklabel start type auto
+@    yaxis  ticklabel start 0.000000
+@    yaxis  ticklabel stop type auto
+@    yaxis  ticklabel stop 0.000000
+@    yaxis  ticklabel char size 1.000000
+@    yaxis  ticklabel font 0
+@    yaxis  ticklabel color 1
+@    yaxis  tick place both
+@    yaxis  tick spec type none
+@    altxaxis  off
+@    altyaxis  off
+@    legend on
+@    legend loctype view
+@    legend 0.95, 0.25
+@    legend box color 1
+@    legend box pattern 1
+@    legend box linewidth 2.0
+@    legend box linestyle 1
+@    legend box fill color 0
+@    legend box fill pattern 1
+@    legend font 0
+@    legend char size 0.650000
+@    legend color 1
+@    legend length 4
+@    legend vgap 1
+@    legend hgap 1
+@    legend invert false
+@    frame type 0
+@    frame linestyle 1
+@    frame linewidth 2.0
+@    frame color 1
+@    frame pattern 1
+@    frame background color 0
+@    frame background pattern 0
+@    s0 hidden false
+@    s0 type xy
+@    s0 symbol 2
+@    s0 symbol size 0.500000
+@    s0 symbol color 1
+@    s0 symbol pattern 1
+@    s0 symbol fill color 1
+@    s0 symbol fill pattern 0
+@    s0 symbol linewidth 1.0
+@    s0 symbol linestyle 1
+@    s0 symbol char 65
+@    s0 symbol char font 0
+@    s0 symbol skip 0
+@    s0 line type 1
+@    s0 line linestyle 1
+@    s0 line linewidth 2.0
+@    s0 line color 1
+@    s0 line pattern 1
+@    s0 baseline type 0
+@    s0 baseline off
+@    s0 dropline off
+@    s0 fill type 0
+@    s0 fill rule 0
+@    s0 fill color 1
+@    s0 fill pattern 1
+@    s0 avalue off
+@    s0 avalue type 2
+@    s0 avalue char size 1.000000
+@    s0 avalue font 0
+@    s0 avalue color 1
+@    s0 avalue rot 0
+@    s0 avalue format general
+@    s0 avalue prec 3
+@    s0 avalue prepend ""
+@    s0 avalue append ""
+@    s0 avalue offset 0.000000 , 0.000000
+@    s0 errorbar on
+@    s0 errorbar place both
+@    s0 errorbar color 1
+@    s0 errorbar pattern 1
+@    s0 errorbar size 1.000000
+@    s0 errorbar linewidth 1.0
+@    s0 errorbar linestyle 1
+@    s0 errorbar riser linewidth 1.0
+@    s0 errorbar riser linestyle 1
+@    s0 errorbar riser clip off
+@    s0 errorbar riser clip length 0.100000
+@    s0 comment "Cols 1:3"
+@    s0 legend  "\xf=0.2, d=20, \f{} D=40"
+@    s1 hidden false
+@    s1 type xy
+@    s1 symbol 2
+@    s1 symbol size 0.500000
+@    s1 symbol color 2
+@    s1 symbol pattern 1
+@    s1 symbol fill color 2
+@    s1 symbol fill pattern 0
+@    s1 symbol linewidth 1.0
+@    s1 symbol linestyle 1
+@    s1 symbol char 65
+@    s1 symbol char font 0
+@    s1 symbol skip 0
+@    s1 line type 1
+@    s1 line linestyle 1
+@    s1 line linewidth 2.0
+@    s1 line color 2
+@    s1 line pattern 1
+@    s1 baseline type 0
+@    s1 baseline off
+@    s1 dropline off
+@    s1 fill type 0
+@    s1 fill rule 0
+@    s1 fill color 1
+@    s1 fill pattern 1
+@    s1 avalue off
+@    s1 avalue type 2
+@    s1 avalue char size 1.000000
+@    s1 avalue font 0
+@    s1 avalue color 1
+@    s1 avalue rot 0
+@    s1 avalue format general
+@    s1 avalue prec 3
+@    s1 avalue prepend ""
+@    s1 avalue append ""
+@    s1 avalue offset 0.000000 , 0.000000
+@    s1 errorbar on
+@    s1 errorbar place both
+@    s1 errorbar color 2
+@    s1 errorbar pattern 1
+@    s1 errorbar size 1.000000
+@    s1 errorbar linewidth 1.0
+@    s1 errorbar linestyle 1
+@    s1 errorbar riser linewidth 1.0
+@    s1 errorbar riser linestyle 1
+@    s1 errorbar riser clip off
+@    s1 errorbar riser clip length 0.100000
+@    s1 comment "Cols 1:3"
+@    s1 legend  "\xf=0.2, d=20, \f{} D=40"
+@    s2 hidden false
+@    s2 type xy
+@    s2 symbol 2
+@    s2 symbol size 0.500000
+@    s2 symbol color 4
+@    s2 symbol pattern 1
+@    s2 symbol fill color 4
+@    s2 symbol fill pattern 0
+@    s2 symbol linewidth 1.0
+@    s2 symbol linestyle 1
+@    s2 symbol char 65
+@    s2 symbol char font 0
+@    s2 symbol skip 0
+@    s2 line type 1
+@    s2 line linestyle 1
+@    s2 line linewidth 2.0
+@    s2 line color 4
+@    s2 line pattern 1
+@    s2 baseline type 0
+@    s2 baseline off
+@    s2 dropline off
+@    s2 fill type 0
+@    s2 fill rule 0
+@    s2 fill color 1
+@    s2 fill pattern 1
+@    s2 avalue off
+@    s2 avalue type 2
+@    s2 avalue char size 1.000000
+@    s2 avalue font 0
+@    s2 avalue color 1
+@    s2 avalue rot 0
+@    s2 avalue format general
+@    s2 avalue prec 3
+@    s2 avalue prepend ""
+@    s2 avalue append ""
+@    s2 avalue offset 0.000000 , 0.000000
+@    s2 errorbar on
+@    s2 errorbar place both
+@    s2 errorbar color 4
+@    s2 errorbar pattern 1
+@    s2 errorbar size 1.000000
+@    s2 errorbar linewidth 1.0
+@    s2 errorbar linestyle 1
+@    s2 errorbar riser linewidth 1.0
+@    s2 errorbar riser linestyle 1
+@    s2 errorbar riser clip off
+@    s2 errorbar riser clip length 0.100000
+@    s2 comment "Cols 1:3"
+@    s2 legend  "\xf=0.2, d=16, \f{} D=35"
+@    s3 hidden false
+@    s3 type xy
+@    s3 symbol 2
+@    s3 symbol size 0.500000
+@    s3 symbol color 3
+@    s3 symbol pattern 1
+@    s3 symbol fill color 3
+@    s3 symbol fill pattern 0
+@    s3 symbol linewidth 1.0
+@    s3 symbol linestyle 1
+@    s3 symbol char 65
+@    s3 symbol char font 0
+@    s3 symbol skip 0
+@    s3 line type 1
+@    s3 line linestyle 1
+@    s3 line linewidth 2.0
+@    s3 line color 3
+@    s3 line pattern 1
+@    s3 baseline type 0
+@    s3 baseline off
+@    s3 dropline off
+@    s3 fill type 0
+@    s3 fill rule 0
+@    s3 fill color 1
+@    s3 fill pattern 1
+@    s3 avalue off
+@    s3 avalue type 2
+@    s3 avalue char size 1.000000
+@    s3 avalue font 0
+@    s3 avalue color 1
+@    s3 avalue rot 0
+@    s3 avalue format general
+@    s3 avalue prec 3
+@    s3 avalue prepend ""
+@    s3 avalue append ""
+@    s3 avalue offset 0.000000 , 0.000000
+@    s3 errorbar on
+@    s3 errorbar place both
+@    s3 errorbar color 3
+@    s3 errorbar pattern 1
+@    s3 errorbar size 1.000000
+@    s3 errorbar linewidth 1.0
+@    s3 errorbar linestyle 1
+@    s3 errorbar riser linewidth 1.0
+@    s3 errorbar riser linestyle 1
+@    s3 errorbar riser clip off
+@    s3 errorbar riser clip length 0.100000
+@    s3 comment "Cols 1:3"
+@    s3 legend  "\xf=0.2, d=16, \f{} D=35"
+@target G0.S0
+@type xy
+1 0.176404
+3 0.230019
+5 0.363764
+7 0.455536
+9 0.59179
+11 0.593799
+13 0.663678
+15 1.015643
+17 0.972969
+19 1.010267
+21 1.095152
+23 1.356101
+25 1.558308
+27 1.739363
+29 2.082965
+31 2.365914
+33 2.78428
+35 3.200146
+37 4.05265
+39 5.847669
+41 8.480621
+43 11.021345
+45 7.498353
+47 5.102477
+49 3.733777
+51 2.777696
+53 1.928169
+55 1.287365
+57 0.772708
+59 0.009152
+61 -0.143039
+63 -0.400958
+65 -0.698206
+67 -1.14417
+69 -1.915007
+71 -2.861106
+73 -4.053728
+75 -6.192624
+77 -9.381109
+79 -7.61144
+81 -5.671043
+83 -4.170494
+85 -3.321268
+87 -2.723624
+89 -2.274513
+91 -1.663423
+93 -1.248425
+95 -1.070021
+97 -0.917193
+99 -0.793713
+101 -0.620277
+103 -0.556876
+105 -0.448357
+107 -0.363381
+109 -0.297471
+111 -0.210657
+113 -0.136655
+115 -0.094516
+117 -0.052484
+119 0.092297
+&
+@target G0.S1
+@type xy
+1 0.019298
+3 0.001633
+5 0.167035
+7 0.311292
+9 0.40581
+11 0.525825
+13 0.814879
+15 1.049033
+17 1.243715
+19 1.405416
+21 1.681574
+23 1.955132
+25 2.456548
+27 3.116626
+29 4.067424
+31 5.515366
+33 7.983061
+35 11.315971
+37 15.149578
+39 14.702581
+41 9.18861
+43 6.633101
+45 4.990647
+47 3.799841
+49 2.881596
+51 1.973802
+53 1.157491
+55 0.541839
+57 0.052416
+59 -0.425855
+61 0.711716
+63 0.116736
+65 -0.536533
+67 -1.19665
+69 -1.867754
+71 -2.764533
+73 -3.893741
+75 -5.17066
+77 -6.790083
+79 -9.270546
+81 -14.666713
+83 -14.802773
+85 -11.288344
+87 -8.520775
+89 -6.453975
+91 -5.077521
+93 -4.110462
+95 -3.175424
+97 -2.807389
+99 -2.290365
+101 -1.958111
+103 -1.753698
+105 -1.489234
+107 -1.379894
+109 -1.134376
+111 -0.848443
+113 -0.692287
+115 -0.513391
+117 -0.3434
+119 -0.203925
+&
+@target G0.S2
+@type xy
+1 0.445745
+3 0.490306
+5 0.634576
+7 0.874881
+9 1.034496
+11 1.367734
+13 1.710841
+15 1.960598
+17 2.461403
+19 2.915062
+21 3.505878
+23 4.165438
+25 5.542384
+27 7.722452
+29 10.97435
+31 15.903468
+33 19.934543
+35 14.115122
+37 9.999012
+39 7.712778
+41 6.11474
+43 4.765172
+45 3.72445
+47 2.765031
+49 1.874057
+51 1.117832
+53 0.406287
+55 -0.111986
+57 -0.707948
+59 -1.365405
+61 0.922569
+63 0.846797
+65 0.425323
+67 -0.088535
+69 -0.685543
+71 -1.389209
+73 -2.183888
+75 -3.167247
+77 -4.123774
+79 -5.405881
+81 -6.937567
+83 -9.104728
+85 -13.04627
+87 -18.658117
+89 -15.269569
+91 -10.838381
+93 -7.703158
+95 -5.468998
+97 -4.015647
+99 -3.070971
+101 -2.500554
+103 -2.015304
+105 -1.749437
+107 -1.347055
+109 -1.068803
+111 -0.863974
+113 -0.684207
+115 -0.403689
+117 -0.20138
+119 0.058171
+&
+@target G0.S3
+@type xy
+1 0.107765
+3 0.3097
+5 0.404939
+7 0.480324
+9 0.728908
+11 0.684942
+13 0.725322
+15 0.855202
+17 1.00213
+19 1.365333
+21 1.558315
+23 1.80517
+25 2.321945
+27 2.864356
+29 3.492233
+31 4.258585
+33 5.090292
+35 6.061534
+37 7.433509
+39 9.145345
+41 11.180332
+43 12.604314
+45 8.513267
+47 5.917471
+49 4.291354
+51 2.97617
+53 2.029055
+55 1.152131
+57 0.653179
+59 0.12444
+61 0.019452
+63 -0.514183
+65 -0.918978
+67 -1.64863
+69 -2.59006
+71 -3.843662
+73 -5.554324
+75 -8.369638
+77 -12.559269
+79 -10.695704
+81 -8.082616
+83 -6.3115
+85 -4.918923
+87 -3.833734
+89 -3.010931
+91 -2.487536
+93 -2.225363
+95 -1.883555
+97 -1.604625
+99 -1.387725
+101 -1.24069
+103 -1.078687
+105 -0.830202
+107 -0.767692
+109 -0.508288
+111 -0.456053
+113 -0.436068
+115 -0.222122
+117 -0.00365
+119 0.083133
+&
+@target G0.S4
+@type xy
+1 0.329714
+3 0.388344
+5 0.609813
+7 0.925436
+9 1.159361
+11 1.255715
+13 1.497035
+15 1.840032
+17 2.255675
+19 2.694068
+21 2.991498
+23 3.480474
+25 4.316436
+27 5.679224
+29 7.409125
+31 9.796728
+33 12.834064
+35 16.647049
+37 20.546177
+39 19.173903
+41 12.495932
+43 9.421203
+45 7.300519
+47 5.808664
+49 4.58208
+51 3.511019
+53 2.524563
+55 1.778153
+57 1.198145
+59 0.981814
+61 1.29812
+63 0.042675
+65 -0.704895
+67 -1.464027
+69 -2.392801
+71 -3.549903
+73 -4.881452
+75 -6.60327
+77 -8.750394
+79 -11.906432
+81 -18.33424
+83 -19.99018
+85 -16.931791
+87 -13.726456
+89 -10.863196
+91 -8.651625
+93 -6.818957
+95 -5.445882
+97 -4.365111
+99 -3.506597
+101 -2.879158
+103 -2.364364
+105 -1.973508
+107 -1.511208
+109 -1.188889
+111 -1.027433
+113 -0.799751
+115 -0.727545
+117 -0.484063
+119 -0.076743
+&
+@target G0.S5
+@type xy
+1 -0.034752
+3 0.335915
+5 0.481851
+7 0.867789
+9 1.189834
+11 1.59208
+13 2.030202
+15 2.530891
+17 3.016539
+19 3.696047
+21 4.905443
+23 6.479854
+25 8.813039
+27 12.160348
+29 15.954671
+31 20.557472
+33 23.244933
+35 16.67767
+37 12.241051
+39 9.693751
+41 7.681508
+43 6.061423
+45 4.699245
+47 3.501039
+49 2.523783
+51 1.718587
+53 0.885652
+55 0.288587
+57 -0.40622
+59 -1.069977
+61 0.00464
+63 -0.31196
+65 -0.848466
+67 -1.389347
+69 -2.066643
+71 -2.9649
+73 -3.852884
+75 -4.933856
+77 -6.276497
+79 -7.664683
+81 -9.481081
+83 -12.091154
+85 -16.678728
+87 -23.549403
+89 -20.937684
+91 -16.438847
+93 -12.547173
+95 -9.420486
+97 -7.286611
+99 -5.70321
+101 -4.613863
+103 -3.792237
+105 -3.066936
+107 -2.525859
+109 -2.080426
+111 -1.756965
+113 -1.366664
+115 -1.05977
+117 -0.771045
+119 -0.345499
+&
+@target G0.S6
+@type xy
+1 -0.073418
+3 0.331122
+5 0.737493
+7 1.051141
+9 1.469155
+11 1.935354
+13 2.478159
+15 3.401151
+17 4.630975
+19 6.446349
+21 8.867588
+23 12.141171
+25 15.998708
+27 20.550738
+29 19.971059
+31 13.172087
+33 10.159262
+35 8.158634
+37 6.672055
+39 5.574152
+41 4.450256
+43 3.612476
+45 2.835552
+47 2.132107
+49 1.50025
+51 1.024788
+53 0.682162
+55 0.365316
+57 -0.069365
+59 -0.285846
+61 1.79649
+63 1.329853
+65 0.806055
+67 0.263315
+69 -0.34951
+71 -0.939639
+73 -1.592294
+75 -2.238878
+77 -3.03134
+79 -3.788616
+81 -4.743499
+83 -5.816962
+85 -7.15988
+87 -8.939022
+89 -11.676503
+91 -17.691137
+93 -18.5891
+95 -14.834964
+97 -11.472547
+99 -8.698598
+101 -6.511872
+103 -4.822887
+105 -3.544119
+107 -2.545185
+109 -1.919262
+111 -1.399274
+113 -1.048306
+115 -0.871202
+117 -0.665493
+119 -0.471955
+&
+@target G0.S7
+@type xy
+1 -0.040352
+3 0.349047
+5 0.58779
+7 0.86045
+9 1.20686
+11 1.633194
+13 1.884573
+15 2.330295
+17 3.015507
+19 3.508009
+21 4.207079
+23 5.092147
+25 6.247042
+27 7.614204
+29 9.372961
+31 11.377646
+33 13.561536
+35 15.973635
+37 17.092032
+39 12.021589
+41 8.595181
+43 6.874577
+45 5.309649
+47 4.155223
+49 3.159154
+51 2.290615
+53 1.751895
+55 1.274023
+57 0.999876
+59 1.288945
+61 1.028865
+63 -0.545347
+65 -1.353808
+67 -1.864359
+69 -2.613055
+71 -3.312298
+73 -4.345816
+75 -5.595492
+77 -6.998676
+79 -8.972507
+81 -12.147215
+83 -17.151541
+85 -15.805695
+87 -13.423001
+89 -11.356348
+91 -9.462431
+93 -7.831187
+95 -6.349898
+97 -5.234776
+99 -4.263019
+101 -3.304544
+103 -2.817905
+105 -2.34491
+107 -1.931812
+109 -1.664701
+111 -1.514619
+113 -1.473389
+115 -1.143043
+117 -0.782293
+119 -0.395188
+&
+@target G1.S0
+@type xy
+1 -1.809046
+3 -1.746321
+5 -1.911788
+7 -2.05416
+9 -2.175347
+11 -2.415516
+13 -3.296477
+15 -4.826674
+17 -8.027658
+19 -11.456667
+21 -7.927212
+23 -5.307087
+25 -3.996829
+27 -3.036186
+29 -2.333339
+31 -1.743374
+33 -1.169323
+35 -0.63234
+37 -0.066366
+39 0.566845
+41 1.177912
+43 1.848505
+45 2.488894
+47 3.20384
+49 4.215924
+51 5.496136
+53 7.660282
+55 13.106843
+57 14.429548
+59 13.317005
+61 14.488884
+63 18.795844
+65 17.831391
+67 10.800767
+69 7.910081
+71 6.122619
+73 4.563354
+75 3.367897
+77 2.326419
+79 1.413489
+81 0.66895
+83 0.028902
+85 -0.72944
+87 -1.541706
+89 -2.39796
+91 -3.385067
+93 -4.347476
+95 -5.644708
+97 -7.424144
+99 -10.928929
+101 -15.543902
+103 -10.336798
+105 -5.924512
+107 -3.889099
+109 -2.804302
+111 -2.320922
+113 -2.014355
+115 -2.005449
+117 -2.034015
+119 -1.82402
+&
+@target G1.S1
+@type xy
+1 -2.379508
+3 -2.572704
+5 -2.691909
+7 -3.096338
+9 -3.66375
+11 -4.527006
+13 -6.05798
+15 -8.426221
+17 -11.919036
+19 -15.059142
+21 -10.771823
+23 -7.562917
+25 -5.835861
+27 -4.577365
+29 -3.46714
+31 -2.550258
+33 -1.705629
+35 -1.00217
+37 -0.227825
+39 0.579143
+41 1.413396
+43 2.411319
+45 3.679408
+47 5.05903
+49 6.947572
+51 9.115248
+53 12.443162
+55 20.137086
+57 24.499614
+59 23.720809
+61 23.613479
+63 23.809437
+65 18.710644
+67 10.97797
+69 7.702741
+71 5.490942
+73 4.015155
+75 2.806364
+77 1.820634
+79 1.00241
+81 0.313478
+83 -0.249568
+85 -0.937348
+87 -1.661611
+89 -2.382785
+91 -3.173917
+93 -4.108441
+95 -5.14395
+97 -6.720507
+99 -9.562756
+101 -13.330914
+103 -10.315476
+105 -6.994229
+107 -4.790243
+109 -3.671839
+111 -2.949308
+113 -2.638418
+115 -2.372059
+117 -2.311533
+119 -2.393711
+&
+@target G1.S2
+@type xy
+1 -4.964661
+3 -5.282499
+5 -6.097355
+7 -7.454876
+9 -10.049063
+11 -14.185885
+13 -20.036624
+15 -20.187656
+17 -12.989127
+19 -9.876487
+21 -7.84986
+23 -6.307471
+25 -5.060849
+27 -3.947428
+29 -2.95246
+31 -2.007188
+33 -1.063658
+35 -0.105997
+37 0.852277
+39 1.836568
+41 3.039159
+43 4.333831
+45 5.663794
+47 7.281492
+49 8.99321
+51 11.328051
+53 15.390424
+55 26.008803
+57 30.776529
+59 28.901992
+61 29.142276
+63 31.064765
+65 26.333362
+67 15.685622
+69 11.504686
+71 8.917185
+73 6.981711
+75 5.404068
+77 4.079618
+79 2.849368
+81 1.86504
+83 0.857074
+85 -0.188467
+87 -1.096797
+89 -2.069176
+91 -3.02205
+93 -4.05458
+95 -5.303335
+97 -6.60071
+99 -8.231171
+101 -10.25457
+103 -13.408324
+105 -20.930895
+107 -20.393864
+109 -14.236334
+111 -9.780504
+113 -7.237851
+115 -5.97331
+117 -5.343919
+119 -5.09304
+&
+@target G1.S3
+@type xy
+1 -4.152056
+3 -4.739595
+5 -5.646761
+7 -7.412822
+9 -9.998526
+11 -12.927479
+13 -16.917861
+15 -16.664901
+17 -10.876614
+19 -8.342301
+21 -6.642253
+23 -5.303539
+25 -4.206251
+27 -3.232601
+29 -2.333422
+31 -1.448065
+33 -0.612023
+35 0.273543
+37 1.095464
+39 2.110072
+41 3.281954
+43 4.557677
+45 5.934627
+47 7.467917
+49 9.410584
+51 11.957782
+53 16.152203
+55 26.474104
+57 33.342728
+59 33.052279
+61 32.756554
+63 32.739559
+65 25.982897
+67 15.970707
+69 11.865004
+71 9.087718
+73 6.832532
+75 5.133244
+77 3.753599
+79 2.588243
+81 1.620104
+83 0.777816
+85 -0.010643
+87 -0.837663
+89 -1.593735
+91 -2.472337
+93 -3.282449
+95 -4.165916
+97 -5.16403
+99 -6.467829
+101 -8.106658
+103 -10.567137
+105 -16.345827
+107 -16.733402
+109 -12.361265
+111 -8.917996
+113 -6.390709
+115 -4.820038
+117 -4.130417
+119 -3.876676
+&
+@target G1.S4
+@type xy
+1 -4.668704
+3 -5.156407
+5 -6.051737
+7 -7.787859
+9 -10.296401
+11 -13.724715
+13 -16.198127
+15 -11.612176
+17 -8.377013
+19 -6.528435
+21 -5.240482
+23 -4.308301
+25 -3.391817
+27 -2.577875
+29 -1.839808
+31 -1.195458
+33 -0.555476
+35 0.105055
+37 0.829024
+39 1.556619
+41 2.417582
+43 3.307369
+45 4.211177
+47 5.265016
+49 6.663918
+51 8.763842
+53 13.127542
+55 20.970068
+57 22.381343
+59 22.954049
+61 24.251635
+63 26.073377
+65 26.393022
+67 17.755091
+69 12.539182
+71 9.733292
+73 7.679259
+75 6.035997
+77 4.49201
+79 3.127428
+81 2.050173
+83 0.98656
+85 0.05045
+87 -0.75899
+89 -1.49705
+91 -2.45628
+93 -3.298492
+95 -4.283633
+97 -5.389279
+99 -6.716531
+101 -8.268742
+103 -10.271624
+105 -14.301561
+107 -19.90004
+109 -16.065469
+111 -11.282499
+113 -8.370914
+115 -6.325913
+117 -5.290119
+119 -4.715763
+&
+@target G2.S0
+@type xy
+1 1.125547
+3 3.572418
+5 5.796952
+7 12.119904
+9 22.113428
+11 14.74813
+13 9.7762
+15 7.343721
+17 6.251097
+19 5.451853
+21 3.904535
+23 3.107859
+25 2.228956
+27 1.12851
+29 0.295728
+31 -0.450934
+33 -1.837889
+35 -2.681966
+37 -3.45908
+39 -4.6468
+41 -5.682249
+43 -7.280317
+45 -8.396627
+47 -9.958231
+49 -14.178122
+51 -20.193837
+53 -12.951051
+55 -8.320259
+57 -5.696907
+59 -1.741923
+61 0.194179
+63 2.864144
+65 5.300315
+67 11.387009
+69 19.40426
+71 14.669797
+73 10.166624
+75 7.435996
+77 5.886098
+79 4.691128
+81 3.619498
+83 2.767974
+85 1.709056
+87 1.005108
+89 0.20506
+91 -0.329606
+93 -1.561245
+95 -2.137445
+97 -2.981476
+99 -4.040619
+101 -5.32304
+103 -6.357732
+105 -8.11675
+107 -10.332461
+109 -14.864098
+111 -20.049834
+113 -10.245008
+115 -5.789628
+117 -3.317096
+119 -0.621717
+&
+@target G2.S1
+@type xy
+1 -5.668343
+3 -6.825123
+5 -10.167672
+7 -16.198623
+9 -24.07313
+11 -17.002603
+13 -11.267052
+15 -8.709433
+17 -6.621686
+19 -5.464015
+21 -4.025273
+23 -2.927381
+25 -2.385374
+27 -1.247434
+29 -0.166674
+31 1.326786
+33 2.260237
+35 3.344936
+37 4.911102
+39 5.936338
+41 7.229187
+43 8.950905
+45 11.120694
+47 12.723713
+49 18.0362
+51 25.838656
+53 17.135532
+55 10.783872
+57 8.136498
+59 8.050644
+61 7.518684
+63 8.490187
+65 12.457633
+67 19.607218
+69 26.830184
+71 19.126043
+73 13.483444
+75 10.395273
+77 8.279047
+79 7.002411
+81 5.279027
+83 3.95033
+85 2.876621
+87 2.009219
+89 0.957426
+91 0.032924
+93 -1.00987
+95 -2.109471
+97 -3.463161
+99 -5.083987
+101 -5.687767
+103 -6.989683
+105 -8.55819
+107 -11.813396
+109 -16.803638
+111 -24.86202
+113 -18.078764
+115 -10.055592
+117 -7.431569
+119 -6.417182
+&
+@target G2.S2
+@type xy
+1 -0.654724
+3 -0.108351
+5 0.375771
+7 0.923491
+9 2.831632
+11 5.914546
+13 8.945455
+15 16.364717
+17 18.97103
+19 11.63226
+21 7.745105
+23 5.714881
+25 4.360517
+27 3.80159
+29 2.6829
+31 1.046582
+33 0.004426
+35 -0.719967
+37 -1.288967
+39 -2.097059
+41 -2.453878
+43 -3.329308
+45 -4.959335
+47 -6.652054
+49 -8.350879
+51 -12.956778
+53 -18.148328
+55 -9.715627
+57 -4.587628
+59 -1.581715
+61 1.03657
+63 5.978336
+65 12.449755
+67 21.031378
+69 15.198357
+71 10.87848
+73 8.222714
+75 6.186995
+77 4.458996
+79 3.395089
+81 2.159809
+83 1.201047
+85 0.2985
+87 -0.542067
+89 -1.686879
+91 -2.706655
+93 -3.976197
+95 -5.31303
+97 -6.713076
+99 -8.384111
+101 -11.801339
+103 -18.848532
+105 -16.470424
+107 -9.15483
+109 -6.613087
+111 -3.936723
+113 -2.81448
+115 -1.84079
+117 -1.072268
+119 -1.075823
+&
+@target G2.S3
+@type xy
+1 -3.494348
+3 -3.390022
+5 -3.598723
+7 -4.37212
+9 -5.804052
+11 -9.911392
+13 -13.494574
+15 -18.51781
+17 -19.731175
+19 -12.184337
+21 -9.533715
+23 -7.376626
+25 -5.804822
+27 -4.458714
+29 -3.041604
+31 -2.290361
+33 -0.715601
+35 0.019353
+37 1.442054
+39 2.492525
+41 3.600882
+43 4.38552
+45 6.00917
+47 7.973938
+49 11.18514
+51 16.354335
+53 24.353002
+55 18.26103
+57 13.033043
+59 9.406145
+61 8.747572
+63 9.896945
+65 16.929466
+67 24.138597
+69 16.210415
+71 10.846398
+73 8.374754
+75 6.277618
+77 4.349528
+79 3.240658
+81 2.732604
+83 1.104349
+85 -0.145993
+87 -1.270965
+89 -2.17369
+91 -3.016915
+93 -4.204457
+95 -5.72618
+97 -7.180362
+99 -9.526445
+101 -13.176938
+103 -21.600342
+105 -21.091593
+107 -13.084388
+109 -7.218509
+111 -4.912691
+113 -4.676404
+115 -4.018312
+117 -3.750046
+119 -3.580475
+&

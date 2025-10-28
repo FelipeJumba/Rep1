@@ -1,0 +1,15 @@
+Nessay	 30
+stepT	 0.001000
+noiseTheta	 0.001000
+diam	 1.000000
+kappa	 50.000000
+kappaObs	 1000.000000
+v0	 1.000000
+NstepT	 2000000
+Thecycle	 1000000
+CY_BE	 100000
+CY_AF	 101000
+a0	 0.000000
+n_celula	 4
+d0	 3.000000
+filmclick	 0

@@ -1,0 +1,5 @@
+echo "I am master  profiel"
+cp  Analise_ANA/AnaPefilCriterio/ByDelta_NewformMediaNormal/*  N_SynchroD40f03/
+cp  Analise_ANA/AnaPefilCriterio/ByDelta_NewformMediaNormal/*  N_SynchroD35f03/
+cp  Analise_ANA/AnaPefilCriterio/ByDelta_NewformMediaNormal/*  N_SynchroD30f03/
+cp  Analise_ANA/AnaPefilCriterio/ByDelta_NewformMediaNormal/*  N_SynchroD25f03/

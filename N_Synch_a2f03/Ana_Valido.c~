@@ -1,0 +1,43 @@
+#include<stdio.h>
+#include <stdlib.h>
+#include<string.h>
+#include<math.h>
+int main(){
+  FILE *fp,*fp1,*fpn;
+  int n,i;
+  double a1,a2,a3;
+  double criterio;
+  n=6;
+  fpn=fopen("NValido_criterio.dat","w");;
+  ///
+  fp1=fopen("Valido_Negative_criterio.dat","w");;
+  fp=fopen("TNegative_criterio.dat","r");;
+  for(i=0;i<n;++i){
+    fscanf(fp,"%lf\t%lf\t%lf\n",&a1,&a2,&a3);;
+    criterio=a3;
+    if(criterio<-1.){
+      fprintf(fp1,"%lf\t%lf\t%lf\n",a1,a2,a3);;
+    }else{
+
+      fprintf(fpn,"%lf\t%lf\t%lf\n",a1,a2,a3);;
+    }
+  }
+  fclose(fp);;
+  fclose(fp1);;
+  fp1=fopen("Valido_positive_criterio.dat","w");;
+  fp=fopen("TTpositive_criterio.dat","r");;
+  for(i=0;i<n;++i){
+    fscanf(fp,"%lf\t%lf\t%lf\n",&a1,&a2,&a3);;
+    criterio=a3;
+    if(criterio>9.8){
+      fprintf(fp1,"%lf\t%lf\t%lf\n",a1,a2,a3);;
+    }else{
+
+      fprintf(fpn,"%lf\t%lf\t%lf\n",a1,a2,a3);;
+    }
+  }
+  fclose(fp);;
+  fclose(fp1);;
+  //close the null state
+  fclose(fpn);;
+}

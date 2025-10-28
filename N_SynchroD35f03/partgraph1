@@ -1,0 +1,834 @@
+# Grace project file
+#
+@version 50125
+@page size 842, 595
+@page scroll 5%
+@page inout 5%
+@link page off
+@map font 8 to "Courier", "Courier"
+@map font 10 to "Courier-Bold", "Courier-Bold"
+@map font 11 to "Courier-BoldOblique", "Courier-BoldOblique"
+@map font 9 to "Courier-Oblique", "Courier-Oblique"
+@map font 14 to "Courier-Regular", "Courier-Regular"
+@map font 15 to "D050000L-Regular", "D050000L-Regular"
+@map font 4 to "Helvetica", "Helvetica"
+@map font 6 to "Helvetica-Bold", "Helvetica-Bold"
+@map font 7 to "Helvetica-BoldOblique", "Helvetica-BoldOblique"
+@map font 5 to "Helvetica-Oblique", "Helvetica-Oblique"
+@map font 20 to "NimbusMonoPS-Bold", "NimbusMonoPS-Bold"
+@map font 21 to "NimbusMonoPS-BoldItalic", "NimbusMonoPS-BoldItalic"
+@map font 22 to "NimbusMonoPS-Italic", "NimbusMonoPS-Italic"
+@map font 23 to "NimbusMonoPS-Regular", "NimbusMonoPS-Regular"
+@map font 24 to "NimbusRoman-Bold", "NimbusRoman-Bold"
+@map font 25 to "NimbusRoman-BoldItalic", "NimbusRoman-BoldItalic"
+@map font 26 to "NimbusRoman-Italic", "NimbusRoman-Italic"
+@map font 27 to "NimbusRoman-Regular", "NimbusRoman-Regular"
+@map font 28 to "NimbusSans-Bold", "NimbusSans-Bold"
+@map font 29 to "NimbusSans-BoldItalic", "NimbusSans-BoldItalic"
+@map font 30 to "NimbusSans-Italic", "NimbusSans-Italic"
+@map font 31 to "NimbusSans-Regular", "NimbusSans-Regular"
+@map font 32 to "NimbusSansNarrow-Bold", "NimbusSansNarrow-Bold"
+@map font 33 to "NimbusSansNarrow-BoldOblique", "NimbusSansNarrow-BoldOblique"
+@map font 34 to "NimbusSansNarrow-Oblique", "NimbusSansNarrow-Oblique"
+@map font 35 to "NimbusSansNarrow-Regular", "NimbusSansNarrow-Regular"
+@map font 36 to "P052-Bold", "P052-Bold"
+@map font 37 to "P052-BoldItalic", "P052-BoldItalic"
+@map font 38 to "P052-Italic", "P052-Italic"
+@map font 39 to "P052-Roman", "P052-Roman"
+@map font 40 to "StandardSymbolsPS-Regular", "StandardSymbolsPS-Regular"
+@map font 12 to "Symbol", "Symbol"
+@map font 2 to "Times-Bold", "Times-Bold"
+@map font 3 to "Times-BoldItalic", "Times-BoldItalic"
+@map font 1 to "Times-Italic", "Times-Italic"
+@map font 0 to "Times-Roman", "Times-Roman"
+@map font 46 to "URWBookman-Demi", "URWBookman-Demi"
+@map font 47 to "URWBookman-DemiItalic", "URWBookman-DemiItalic"
+@map font 48 to "URWBookman-Light", "URWBookman-Light"
+@map font 49 to "URWBookman-LightItalic", "URWBookman-LightItalic"
+@map font 50 to "URWGothic-Book", "URWGothic-Book"
+@map font 51 to "URWGothic-BookOblique", "URWGothic-BookOblique"
+@map font 52 to "URWGothic-Demi", "URWGothic-Demi"
+@map font 53 to "URWGothic-DemiOblique", "URWGothic-DemiOblique"
+@map font 54 to "Utopia-Bold", "Utopia-Bold"
+@map font 55 to "Utopia-BoldItalic", "Utopia-BoldItalic"
+@map font 56 to "Utopia-Italic", "Utopia-Italic"
+@map font 57 to "Utopia-Regular", "Utopia-Regular"
+@map font 58 to "Z003-MediumItalic", "Z003-MediumItalic"
+@map font 13 to "ZapfDingbats", "ZapfDingbats"
+@map color 0 to (255, 255, 255), "white"
+@map color 1 to (0, 0, 0), "black"
+@map color 2 to (255, 0, 0), "red"
+@map color 3 to (0, 255, 0), "green"
+@map color 4 to (0, 0, 255), "blue"
+@map color 5 to (255, 255, 0), "yellow"
+@map color 6 to (188, 143, 143), "brown"
+@map color 7 to (220, 220, 220), "grey"
+@map color 8 to (148, 0, 211), "violet"
+@map color 9 to (0, 255, 255), "cyan"
+@map color 10 to (255, 0, 255), "magenta"
+@map color 11 to (255, 165, 0), "orange"
+@map color 12 to (114, 33, 188), "indigo"
+@map color 13 to (103, 7, 72), "maroon"
+@map color 14 to (64, 224, 208), "turquoise"
+@map color 15 to (0, 139, 0), "green4"
+@reference date 0
+@date wrap off
+@date wrap year 1950
+@default linewidth 1.0
+@default linestyle 1
+@default color 1
+@default pattern 1
+@default font 0
+@default char size 1.000000
+@default symbol size 1.000000
+@default sformat "%.8g"
+@background color 0
+@page background fill on
+@timestamp off
+@timestamp 0.03, 0.03
+@timestamp color 1
+@timestamp rot 0
+@timestamp font 0
+@timestamp char size 1.000000
+@timestamp def "Wed Dec 27 21:20:29 2023"
+@r0 off
+@link r0 to g0
+@r0 type above
+@r0 linestyle 1
+@r0 linewidth 1.0
+@r0 color 1
+@r0 line 0, 0, 0, 0
+@r1 off
+@link r1 to g0
+@r1 type above
+@r1 linestyle 1
+@r1 linewidth 1.0
+@r1 color 1
+@r1 line 0, 0, 0, 0
+@r2 off
+@link r2 to g0
+@r2 type above
+@r2 linestyle 1
+@r2 linewidth 1.0
+@r2 color 1
+@r2 line 0, 0, 0, 0
+@r3 off
+@link r3 to g0
+@r3 type above
+@r3 linestyle 1
+@r3 linewidth 1.0
+@r3 color 1
+@r3 line 0, 0, 0, 0
+@r4 off
+@link r4 to g0
+@r4 type above
+@r4 linestyle 1
+@r4 linewidth 1.0
+@r4 color 1
+@r4 line 0, 0, 0, 0
+@g0 on
+@g0 hidden false
+@g0 type XY
+@g0 stacked false
+@g0 bar hgap 0.000000
+@g0 fixedpoint off
+@g0 fixedpoint type 0
+@g0 fixedpoint xy 0.000000, 0.000000
+@g0 fixedpoint format general general
+@g0 fixedpoint prec 6, 6
+@with g0
+@    world 1000, -0.9, 2000, -0.5
+@    stack world 0, 0, 0, 0
+@    znorm 1
+@    view 0.150000, 0.150000, 1.366141, 0.850000
+@    title ""
+@    title font 0
+@    title size 1.500000
+@    title color 1
+@    subtitle ""
+@    subtitle font 0
+@    subtitle size 1.000000
+@    subtitle color 1
+@    xaxes scale Normal
+@    yaxes scale Normal
+@    xaxes invert off
+@    yaxes invert off
+@    xaxis  on
+@    xaxis  type zero false
+@    xaxis  offset 0.000000 , 0.000000
+@    xaxis  bar on
+@    xaxis  bar color 1
+@    xaxis  bar linestyle 1
+@    xaxis  bar linewidth 1.0
+@    xaxis  label "t"
+@    xaxis  label layout para
+@    xaxis  label place auto
+@    xaxis  label char size 2.500000
+@    xaxis  label font 0
+@    xaxis  label color 1
+@    xaxis  label place normal
+@    xaxis  tick on
+@    xaxis  tick major 200
+@    xaxis  tick minor ticks 1
+@    xaxis  tick default 6
+@    xaxis  tick place rounded true
+@    xaxis  tick in
+@    xaxis  tick major size 1.000000
+@    xaxis  tick major color 1
+@    xaxis  tick major linewidth 1.0
+@    xaxis  tick major linestyle 1
+@    xaxis  tick major grid off
+@    xaxis  tick minor color 1
+@    xaxis  tick minor linewidth 1.0
+@    xaxis  tick minor linestyle 1
+@    xaxis  tick minor grid off
+@    xaxis  tick minor size 0.500000
+@    xaxis  ticklabel on
+@    xaxis  ticklabel format general
+@    xaxis  ticklabel prec 5
+@    xaxis  ticklabel formula ""
+@    xaxis  ticklabel append ""
+@    xaxis  ticklabel prepend ""
+@    xaxis  ticklabel angle 0
+@    xaxis  ticklabel skip 0
+@    xaxis  ticklabel stagger 0
+@    xaxis  ticklabel place normal
+@    xaxis  ticklabel offset auto
+@    xaxis  ticklabel offset 0.000000 , 0.010000
+@    xaxis  ticklabel start type auto
+@    xaxis  ticklabel start 0.000000
+@    xaxis  ticklabel stop type auto
+@    xaxis  ticklabel stop 0.000000
+@    xaxis  ticklabel char size 1.250000
+@    xaxis  ticklabel font 0
+@    xaxis  ticklabel color 1
+@    xaxis  tick place both
+@    xaxis  tick spec type none
+@    yaxis  on
+@    yaxis  type zero false
+@    yaxis  offset 0.000000 , 0.000000
+@    yaxis  bar on
+@    yaxis  bar color 1
+@    yaxis  bar linestyle 1
+@    yaxis  bar linewidth 1.0
+@    yaxis  label "C\s\xw\s1\N\s\xw\s2\N\f{}(t) ( x 10\S-4\N)"
+@    yaxis  label layout para
+@    yaxis  label place auto
+@    yaxis  label char size 1.250000
+@    yaxis  label font 0
+@    yaxis  label color 1
+@    yaxis  label place normal
+@    yaxis  tick on
+@    yaxis  tick major 0.1
+@    yaxis  tick minor ticks 1
+@    yaxis  tick default 6
+@    yaxis  tick place rounded true
+@    yaxis  tick in
+@    yaxis  tick major size 1.000000
+@    yaxis  tick major color 1
+@    yaxis  tick major linewidth 1.0
+@    yaxis  tick major linestyle 1
+@    yaxis  tick major grid off
+@    yaxis  tick minor color 1
+@    yaxis  tick minor linewidth 1.0
+@    yaxis  tick minor linestyle 1
+@    yaxis  tick minor grid off
+@    yaxis  tick minor size 0.500000
+@    yaxis  ticklabel on
+@    yaxis  ticklabel format general
+@    yaxis  ticklabel prec 5
+@    yaxis  ticklabel formula ""
+@    yaxis  ticklabel append ""
+@    yaxis  ticklabel prepend ""
+@    yaxis  ticklabel angle 0
+@    yaxis  ticklabel skip 0
+@    yaxis  ticklabel stagger 0
+@    yaxis  ticklabel place normal
+@    yaxis  ticklabel offset auto
+@    yaxis  ticklabel offset 0.000000 , 0.010000
+@    yaxis  ticklabel start type auto
+@    yaxis  ticklabel start 0.000000
+@    yaxis  ticklabel stop type auto
+@    yaxis  ticklabel stop 0.000000
+@    yaxis  ticklabel char size 1.250000
+@    yaxis  ticklabel font 0
+@    yaxis  ticklabel color 1
+@    yaxis  tick place both
+@    yaxis  tick spec type none
+@    altxaxis  off
+@    altyaxis  off
+@    legend on
+@    legend loctype view
+@    legend 0.85, 0.8
+@    legend box color 1
+@    legend box pattern 1
+@    legend box linewidth 1.0
+@    legend box linestyle 1
+@    legend box fill color 0
+@    legend box fill pattern 1
+@    legend font 0
+@    legend char size 1.000000
+@    legend color 1
+@    legend length 4
+@    legend vgap 1
+@    legend hgap 1
+@    legend invert false
+@    frame type 0
+@    frame linestyle 1
+@    frame linewidth 1.0
+@    frame color 1
+@    frame pattern 1
+@    frame background color 0
+@    frame background pattern 0
+@    s0 hidden false
+@    s0 type xy
+@    s0 symbol 0
+@    s0 symbol size 1.000000
+@    s0 symbol color 1
+@    s0 symbol pattern 1
+@    s0 symbol fill color 1
+@    s0 symbol fill pattern 0
+@    s0 symbol linewidth 1.0
+@    s0 symbol linestyle 1
+@    s0 symbol char 65
+@    s0 symbol char font 0
+@    s0 symbol skip 0
+@    s0 line type 1
+@    s0 line linestyle 1
+@    s0 line linewidth 2.0
+@    s0 line color 1
+@    s0 line pattern 1
+@    s0 baseline type 0
+@    s0 baseline off
+@    s0 dropline off
+@    s0 fill type 0
+@    s0 fill rule 0
+@    s0 fill color 1
+@    s0 fill pattern 1
+@    s0 avalue off
+@    s0 avalue type 2
+@    s0 avalue char size 1.000000
+@    s0 avalue font 0
+@    s0 avalue color 1
+@    s0 avalue rot 0
+@    s0 avalue format general
+@    s0 avalue prec 3
+@    s0 avalue prepend ""
+@    s0 avalue append ""
+@    s0 avalue offset 0.000000 , 0.000000
+@    s0 errorbar on
+@    s0 errorbar place both
+@    s0 errorbar color 1
+@    s0 errorbar pattern 1
+@    s0 errorbar size 1.000000
+@    s0 errorbar linewidth 1.0
+@    s0 errorbar linestyle 1
+@    s0 errorbar riser linewidth 1.0
+@    s0 errorbar riser linestyle 1
+@    s0 errorbar riser clip off
+@    s0 errorbar riser clip length 0.100000
+@    s0 comment "Cols 1:3"
+@    s0 legend  ""
+@target G0.S0
+@type xy
+1002 -0.697998
+1004 -0.694079
+1006 -0.695668
+1008 -0.696468
+1010 -0.695869
+1012 -0.691893
+1014 -0.684993
+1016 -0.683182
+1018 -0.679532
+1020 -0.671414
+1022 -0.669478
+1024 -0.684097
+1026 -0.680459
+1028 -0.672567
+1030 -0.677172
+1032 -0.681523
+1034 -0.680618
+1036 -0.666937
+1038 -0.671271
+1040 -0.644471
+1042 -0.633507
+1044 -0.622166
+1046 -0.617242
+1048 -0.618706
+1050 -0.612681
+1052 -0.610802
+1054 -0.608388
+1056 -0.599619
+1058 -0.595794
+1060 -0.577092
+1062 -0.581585
+1064 -0.579315
+1066 -0.599659
+1068 -0.583644
+1070 -0.601048
+1072 -0.601654
+1074 -0.588311
+1076 -0.592513
+1078 -0.576592
+1080 -0.574522
+1082 -0.576315
+1084 -0.581306
+1086 -0.586186
+1088 -0.610785
+1090 -0.61635
+1092 -0.618963
+1094 -0.61552
+1096 -0.63178
+1098 -0.638772
+1100 -0.654341
+1102 -0.651276
+1104 -0.658738
+1106 -0.656276
+1108 -0.66078
+1110 -0.672906
+1112 -0.669366
+1114 -0.675135
+1116 -0.681712
+1118 -0.680863
+1120 -0.671326
+1122 -0.666666
+1124 -0.647152
+1126 -0.635612
+1128 -0.631331
+1130 -0.613426
+1132 -0.607708
+1134 -0.60187
+1136 -0.595124
+1138 -0.590105
+1140 -0.595062
+1142 -0.596398
+1144 -0.592058
+1146 -0.599564
+1148 -0.596166
+1150 -0.598582
+1152 -0.592872
+1154 -0.602228
+1156 -0.599765
+1158 -0.578138
+1160 -0.593167
+1162 -0.584921
+1164 -0.581813
+1166 -0.587696
+1168 -0.583169
+1170 -0.594593
+1172 -0.60525
+1174 -0.599218
+1176 -0.612662
+1178 -0.611854
+1180 -0.612299
+1182 -0.611514
+1184 -0.61532
+1186 -0.634653
+1188 -0.640415
+1190 -0.638787
+1192 -0.631263
+1194 -0.633818
+1196 -0.641619
+1198 -0.628885
+1200 -0.63507
+1202 -0.643358
+1204 -0.642622
+1206 -0.654015
+1208 -0.667674
+1210 -0.67847
+1212 -0.678901
+1214 -0.684727
+1216 -0.690904
+1218 -0.70375
+1220 -0.703559
+1222 -0.698246
+1224 -0.714544
+1226 -0.717437
+1228 -0.716635
+1230 -0.712282
+1232 -0.712002
+1234 -0.711038
+1236 -0.715107
+1238 -0.721359
+1240 -0.730256
+1242 -0.735276
+1244 -0.73515
+1246 -0.726824
+1248 -0.72578
+1250 -0.71553
+1252 -0.705508
+1254 -0.714383
+1256 -0.716724
+1258 -0.710639
+1260 -0.713409
+1262 -0.720397
+1264 -0.713853
+1266 -0.714082
+1268 -0.709819
+1270 -0.70451
+1272 -0.711072
+1274 -0.705566
+1276 -0.695213
+1278 -0.682377
+1280 -0.691287
+1282 -0.683519
+1284 -0.674335
+1286 -0.672967
+1288 -0.676713
+1290 -0.675367
+1292 -0.699267
+1294 -0.691716
+1296 -0.688663
+1298 -0.685597
+1300 -0.696408
+1302 -0.694421
+1304 -0.706526
+1306 -0.70963
+1308 -0.714178
+1310 -0.717189
+1312 -0.723164
+1314 -0.726454
+1316 -0.711417
+1318 -0.713336
+1320 -0.714238
+1322 -0.730382
+1324 -0.740037
+1326 -0.741121
+1328 -0.74146
+1330 -0.738398
+1332 -0.74085
+1334 -0.728668
+1336 -0.738384
+1338 -0.760361
+1340 -0.767555
+1342 -0.749874
+1344 -0.734835
+1346 -0.721906
+1348 -0.728124
+1350 -0.732
+1352 -0.732453
+1354 -0.741159
+1356 -0.730735
+1358 -0.752239
+1360 -0.757889
+1362 -0.7684
+1364 -0.766401
+1366 -0.77217
+1368 -0.781089
+1370 -0.769621
+1372 -0.769199
+1374 -0.759473
+1376 -0.759651
+1378 -0.772449
+1380 -0.784467
+1382 -0.782521
+1384 -0.783295
+1386 -0.787304
+1388 -0.773368
+1390 -0.765031
+1392 -0.759698
+1394 -0.759205
+1396 -0.7561
+1398 -0.752755
+1400 -0.740813
+1402 -0.734458
+1404 -0.730507
+1406 -0.724816
+1408 -0.716723
+1410 -0.723497
+1412 -0.714844
+1414 -0.717806
+1416 -0.709108
+1418 -0.707922
+1420 -0.704723
+1422 -0.700417
+1424 -0.705244
+1426 -0.69118
+1428 -0.702646
+1430 -0.699311
+1432 -0.697223
+1434 -0.70322
+1436 -0.70489
+1438 -0.703412
+1440 -0.70124
+1442 -0.699189
+1444 -0.696903
+1446 -0.695423
+1448 -0.699706
+1450 -0.713977
+1452 -0.715286
+1454 -0.708004
+1456 -0.710539
+1458 -0.703896
+1460 -0.703636
+1462 -0.698507
+1464 -0.699775
+1466 -0.691405
+1468 -0.68849
+1470 -0.68837
+1472 -0.683984
+1474 -0.688606
+1476 -0.694632
+1478 -0.68181
+1480 -0.66994
+1482 -0.669349
+1484 -0.673774
+1486 -0.675337
+1488 -0.671034
+1490 -0.666165
+1492 -0.67315
+1494 -0.675992
+1496 -0.681588
+1498 -0.675565
+1500 -0.677449
+1502 -0.685636
+1504 -0.692963
+1506 -0.67154
+1508 -0.687889
+1510 -0.685988
+1512 -0.689163
+1514 -0.699889
+1516 -0.695635
+1518 -0.703824
+1520 -0.699763
+1522 -0.704164
+1524 -0.705119
+1526 -0.703644
+1528 -0.687235
+1530 -0.673475
+1532 -0.672056
+1534 -0.67363
+1536 -0.693866
+1538 -0.701994
+1540 -0.705533
+1542 -0.706466
+1544 -0.706168
+1546 -0.697052
+1548 -0.699185
+1550 -0.706783
+1552 -0.715769
+1554 -0.711215
+1556 -0.716159
+1558 -0.734065
+1560 -0.747161
+1562 -0.743518
+1564 -0.741751
+1566 -0.730923
+1568 -0.733266
+1570 -0.723972
+1572 -0.715821
+1574 -0.711515
+1576 -0.718705
+1578 -0.70916
+1580 -0.721546
+1582 -0.722833
+1584 -0.71044
+1586 -0.706076
+1588 -0.70772
+1590 -0.707479
+1592 -0.706286
+1594 -0.710673
+1596 -0.701668
+1598 -0.714857
+1600 -0.706118
+1602 -0.711846
+1604 -0.720242
+1606 -0.716247
+1608 -0.705748
+1610 -0.699812
+1612 -0.716949
+1614 -0.710249
+1616 -0.708984
+1618 -0.70525
+1620 -0.712008
+1622 -0.708248
+1624 -0.711747
+1626 -0.701545
+1628 -0.699494
+1630 -0.695608
+1632 -0.696468
+1634 -0.689051
+1636 -0.691847
+1638 -0.692387
+1640 -0.704246
+1642 -0.711171
+1644 -0.715791
+1646 -0.719402
+1648 -0.735757
+1650 -0.732344
+1652 -0.720165
+1654 -0.706417
+1656 -0.714811
+1658 -0.713576
+1660 -0.712351
+1662 -0.718419
+1664 -0.714561
+1666 -0.713247
+1668 -0.721293
+1670 -0.730382
+1672 -0.719937
+1674 -0.726412
+1676 -0.726244
+1678 -0.730703
+1680 -0.74713
+1682 -0.75514
+1684 -0.762101
+1686 -0.761597
+1688 -0.772237
+1690 -0.809182
+1692 -0.820524
+1694 -0.804453
+1696 -0.802082
+1698 -0.809734
+1700 -0.822306
+1702 -0.822753
+1704 -0.817146
+1706 -0.811193
+1708 -0.812047
+1710 -0.803429
+1712 -0.801017
+1714 -0.790799
+1716 -0.78657
+1718 -0.774814
+1720 -0.770847
+1722 -0.766832
+1724 -0.760353
+1726 -0.764867
+1728 -0.763106
+1730 -0.766574
+1732 -0.763652
+1734 -0.760693
+1736 -0.756696
+1738 -0.760228
+1740 -0.764646
+1742 -0.770287
+1744 -0.774331
+1746 -0.786347
+1748 -0.777126
+1750 -0.761018
+1752 -0.752436
+1754 -0.763563
+1756 -0.758271
+1758 -0.764682
+1760 -0.763922
+1762 -0.775712
+1764 -0.785377
+1766 -0.800309
+1768 -0.80092
+1770 -0.810282
+1772 -0.801994
+1774 -0.806989
+1776 -0.807556
+1778 -0.790667
+1780 -0.798152
+1782 -0.797492
+1784 -0.798889
+1786 -0.817846
+1788 -0.815924
+1790 -0.811546
+1792 -0.821069
+1794 -0.822768
+1796 -0.845904
+1798 -0.856327
+1800 -0.856807
+1802 -0.855328
+1804 -0.848995
+1806 -0.854927
+1808 -0.841789
+1810 -0.833314
+1812 -0.823242
+1814 -0.828061
+1816 -0.815829
+1818 -0.823748
+1820 -0.823425
+1822 -0.818182
+1824 -0.821086
+1826 -0.804234
+1828 -0.784056
+1830 -0.767866
+1832 -0.77591
+1834 -0.769218
+1836 -0.774689
+1838 -0.769468
+1840 -0.764642
+1842 -0.745113
+1844 -0.744194
+1846 -0.742126
+1848 -0.719926
+1850 -0.712842
+1852 -0.711947
+1854 -0.720932
+1856 -0.717769
+1858 -0.713529
+1860 -0.702212
+1862 -0.699668
+1864 -0.685189
+1866 -0.689423
+1868 -0.682636
+1870 -0.68111
+1872 -0.675138
+1874 -0.681635
+1876 -0.676119
+1878 -0.673312
+1880 -0.673078
+1882 -0.683871
+1884 -0.687001
+1886 -0.685156
+1888 -0.677288
+1890 -0.686936
+1892 -0.683387
+1894 -0.685273
+1896 -0.696589
+1898 -0.697967
+1900 -0.711845
+1902 -0.706126
+1904 -0.713721
+1906 -0.727038
+1908 -0.737549
+1910 -0.730807
+1912 -0.734322
+1914 -0.740039
+1916 -0.745386
+1918 -0.746651
+1920 -0.759946
+1922 -0.764163
+1924 -0.771389
+1926 -0.759635
+1928 -0.755038
+1930 -0.74697
+1932 -0.738391
+1934 -0.733516
+1936 -0.712725
+1938 -0.706395
+1940 -0.691399
+1942 -0.681434
+1944 -0.670931
+1946 -0.671654
+1948 -0.671095
+1950 -0.661742
+1952 -0.654208
+1954 -0.647205
+1956 -0.636389
+1958 -0.627936
+1960 -0.623952
+1962 -0.614124
+1964 -0.61707
+1966 -0.607569
+1968 -0.596799
+1970 -0.597503
+1972 -0.60162
+1974 -0.601105
+1976 -0.5933
+1978 -0.591647
+1980 -0.587209
+1982 -0.577852
+1984 -0.569928
+1986 -0.567619
+1988 -0.56819
+1990 -0.568058
+1992 -0.562213
+1994 -0.565058
+1996 -0.575533
+1998 -0.570125
+2000 -0.578362
+&

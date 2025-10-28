@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <math.h>
+
+int  main(){
+  double pi=3.141592;
+  double D,A_D;
+  int n,i;
+  FILE *fp=fopen("Data_f_of_D.dat","w");
+  for(n=0;n<6;++n){
+    D=15.+5.*n;
+    A_D=pi*D*D*0.5;;
+    fprintf(fp,"%lf\t%lf\n",D,A_D);;
+  }
+  fclose(fp);;
+}
